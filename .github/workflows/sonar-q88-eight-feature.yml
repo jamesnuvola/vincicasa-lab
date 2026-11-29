@@ -1,21 +1,21 @@
 name: SONAR Q88 Eight-Feature Formula Grammar
 on:
   workflow_dispatch:
-  workflow_run:
-    workflows: ["Test VinciCasa Lab"]
-    types: [completed]
+  push:
     branches:
       - research/per-number-condition-grammar-20261026
+    paths:
+      - "reports/sequence_agent/per_number_condition_7plus_grammar.json"
 permissions:
   contents: write
   actions: write
 concurrency:
   group: sonar-q88-eight-feature
   cancel-in-progress: false
-# Latest successful CI commit carries both retry markers to dispatch Q87 and Q88.
+# Q88 starts after the validated Q87 report is persisted to this branch.
 jobs:
   evaluate-shards:
-    if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'workflow_dispatch' && contains(github.event.workflow_run.head_commit.message, '[q87-persisted]') && !contains(github.event.workflow_run.head_commit.message, '[q88-persisted]')) }}
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'push' }}
     name: Evaluate shard ${{ matrix.shard }}
     runs-on: ubuntu-latest
     timeout-minutes: 360

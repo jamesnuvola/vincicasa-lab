@@ -1,6 +1,11 @@
 name: SONAR Q86 Six-Feature Formula Grammar
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - research/per-number-condition-grammar-20261026
+    paths:
+      - "reports/sequence_agent/per_number_condition_grammar.json"
 permissions:
   contents: write
   actions: write
@@ -9,6 +14,9 @@ concurrency:
   cancel-in-progress: true
 jobs:
   evaluate-and-persist:
+    concurrency:
+      group: sonar-research-branch-persistence
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:

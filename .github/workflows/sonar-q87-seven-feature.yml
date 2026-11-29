@@ -1,11 +1,11 @@
 name: SONAR Q87 Seven-Feature Formula Grammar
 on:
   workflow_dispatch:
-  workflow_run:
-    workflows: ["Test VinciCasa Lab"]
-    types: [completed]
+  push:
     branches:
       - research/per-number-condition-grammar-20261026
+    paths:
+      - "reports/sequence_agent/per_number_condition_grammar.json"
 permissions:
   contents: write
   actions: write
@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   evaluate-shards:
-    if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'workflow_dispatch' && contains(github.event.workflow_run.head_commit.message, '[q80-validate-persisted]') && !contains(github.event.workflow_run.head_commit.message, '[q87-persisted]') && !contains(github.event.workflow_run.head_commit.message, '[q88-persisted]')) }}
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'push' }}
     name: Evaluate shard ${{ matrix.shard }}
     runs-on: ubuntu-latest
     timeout-minutes: 360
