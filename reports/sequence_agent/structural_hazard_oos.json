@@ -2,65 +2,65 @@
   "status": "COMPLETE_RETROSPECTIVE_EXPLORATORY",
   "source": "data/storico_daily.csv",
   "first_date": "2017-07-17",
-  "last_date": "2026-11-28",
-  "draws": 3422,
+  "last_date": "2026-11-29",
+  "draws": 3423,
   "warmup_draws": 500,
-  "evaluated_draws": 2922,
-  "number_draw_opportunities": 116880,
+  "evaluated_draws": 2923,
+  "number_draw_opportunities": 116920,
   "baseline_probability": 0.125,
   "gap_buckets": {
     "0-4": {
-      "n": 56910,
-      "hits": 7067,
-      "brier_model": 6189.554837304639,
-      "brier_base": 6189.46875,
-      "p_two_sided_vs_0_125": 0.5584291777666037,
+      "n": 56933,
+      "hits": 7070,
+      "brier_model": 6192.164375058745,
+      "brier_base": 6192.078125,
+      "p_two_sided_vs_0_125": 0.5595763580542898,
       "p_holm_across_4_gap_buckets": 1.0,
-      "hit_rate": 0.12417852749956071,
-      "mean_brier_model": 0.10876040831672182,
-      "mean_brier_baseline": 0.10875889562467053
+      "hit_rate": 0.12418105492420915,
+      "mean_brier_model": 0.10876230613280075,
+      "mean_brier_baseline": 0.10876079119315687
     },
     "5-9": {
-      "n": 29158,
-      "hits": 3733,
-      "brier_model": 3255.255455069832,
-      "brier_base": 3255.34375,
-      "p_two_sided_vs_0_125": 0.12095831818371232,
-      "p_holm_across_4_gap_buckets": 0.4838332727348493,
-      "hit_rate": 0.1280266136223335,
-      "mean_brier_model": 0.111641932062207,
-      "mean_brier_baseline": 0.11164496021675012
+      "n": 29166,
+      "hits": 3734,
+      "brier_model": 3256.13054111413,
+      "brier_base": 3256.21875,
+      "p_two_sided_vs_0_125": 0.12100897200403757,
+      "p_holm_across_4_gap_buckets": 0.4840358880161503,
+      "hit_rate": 0.12802578344647877,
+      "mean_brier_model": 0.11164131321107215,
+      "mean_brier_baseline": 0.11164433758485909
     },
     "10-19": {
-      "n": 22758,
-      "hits": 2783,
-      "brier_model": 2442.846170299676,
-      "brier_base": 2442.84375,
-      "p_two_sided_vs_0_125": 0.21908685200816214,
-      "p_holm_across_4_gap_buckets": 0.6572605560244864,
-      "hit_rate": 0.12228666842429035,
-      "mean_brier_model": 0.10734010766761913,
-      "mean_brier_baseline": 0.10734000131821778
+      "n": 22764,
+      "hits": 2784,
+      "brier_model": 2443.6912976602607,
+      "brier_base": 2443.6875,
+      "p_two_sided_vs_0_125": 0.22104446596333815,
+      "p_holm_across_4_gap_buckets": 0.6631333978900145,
+      "hit_rate": 0.12229836584080127,
+      "mean_brier_model": 0.10734894120805925,
+      "mean_brier_baseline": 0.10734877438060095
     },
     "20+": {
-      "n": 8054,
+      "n": 8057,
       "hits": 1027,
-      "brier_model": 896.561519382295,
-      "brier_base": 896.09375,
-      "p_two_sided_vs_0_125": 0.5042775719495716,
+      "brier_model": 896.6083650930482,
+      "brier_base": 896.140625,
+      "p_two_sided_vs_0_125": 0.5124111019639223,
       "p_holm_across_4_gap_buckets": 1.0,
-      "hit_rate": 0.1275142786193196,
-      "mean_brier_model": 0.11131878810309101,
-      "mean_brier_baseline": 0.1112607089644897
+      "hit_rate": 0.12746679905672087,
+      "mean_brier_model": 0.11128315317029269,
+      "mean_brier_baseline": 0.11122509929254065
     }
   },
   "permutation_null_test": {
     "method": "per-target conditional randomization; shuffle five hit labels among 40 numbers while holding prior-only probabilities fixed",
     "permutations": 199,
     "seed": 20261018,
-    "observed_brier_improvement": -4.003953252501052e-06,
-    "null_2_5_percentile": -2.1668479317418614e-05,
-    "null_97_5_percentile": 1.1994045703515805e-06,
+    "observed_brier_improvement": -4.016241241022498e-06,
+    "null_2_5_percentile": -2.2620096563642262e-05,
+    "null_97_5_percentile": 9.312085350724134e-07,
     "p_one_sided_improvement": 0.165,
     "interpretation": "exploratory; not a prospective validation"
   },
@@ -70,12 +70,12 @@
     "null_probability": 0.125
   },
   "overall": {
-    "model_brier": 0.10937900395325251,
+    "model_brier": 0.10937901624124102,
     "baseline_brier": 0.109375,
-    "brier_improvement": -4.003953252501052e-06,
-    "model_log_loss": 0.37678911869581544,
-    "baseline_log_loss": 0.37677016125662116,
-    "log_loss_improvement": -1.8957439194280443e-05
+    "brier_improvement": -4.016241241022498e-06,
+    "model_log_loss": 0.37678917511534116,
+    "baseline_log_loss": 0.37677016125662127,
+    "log_loss_improvement": -1.9013858719899668e-05
   },
   "chronological_splits": {
     "discovery": {
@@ -89,24 +89,24 @@
       "log_loss_improvement": -1.8044746685906036e-05
     },
     "validation": {
-      "targets": 584,
-      "opportunities": 23360,
-      "model_brier": 0.10938375411528527,
+      "targets": 585,
+      "opportunities": 23400,
+      "model_brier": 0.1093839973172331,
       "baseline_brier": 0.109375,
-      "brier_improvement": -8.75411528527023e-06,
-      "model_log_loss": 0.376809888129802,
+      "brier_improvement": -8.997317233098508e-06,
+      "model_log_loss": 0.37681097505483846,
       "baseline_log_loss": 0.37677016125644086,
-      "log_loss_improvement": -3.972687336110464e-05
+      "log_loss_improvement": -4.081379839761243e-05
     },
     "oos": {
       "targets": 585,
       "opportunities": 23400,
-      "model_brier": 0.10937519230756111,
+      "model_brier": 0.10937500238361043,
       "baseline_brier": 0.109375,
-      "brier_improvement": -1.9230756111144915e-07,
-      "model_log_loss": 0.376771119722847,
+      "brier_improvement": -2.383610438448516e-09,
+      "model_log_loss": 0.3767702791992494,
       "baseline_log_loss": 0.37677016125644086,
-      "log_loss_improvement": -9.584664061331463e-07
+      "log_loss_improvement": -1.179428085394733e-07
     }
   },
   "guardrail": "All gap ages and hazard estimates use prior draws only. Conditional randomization preserves five hits per target; Holm corrects the four bucket tests. Historical scores remain exploratory; no prospective promotion."
