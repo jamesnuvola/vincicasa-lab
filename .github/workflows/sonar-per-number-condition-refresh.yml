@@ -1,13 +1,9 @@
 name: SONAR Per-Number Condition Refresh
 
-# Manual full refresh; ordinary branch pushes are handled by the single-writer CI pipeline.
+# Manual recovery only. Canonical archive pushes are handled by ci.yml,
+# which recomputes and validates Q80/Q81/Q82/Q83/Q86 together before persistence.
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - research/per-number-condition-grammar-20261026
-    paths:
-      - "data/storico_daily.csv"
 
 permissions:
   contents: write
