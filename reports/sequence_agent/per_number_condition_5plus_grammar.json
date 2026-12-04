@@ -4,12 +4,12 @@
   "status": "VALIDATED_FINITE_GRAMMAR_COMPLETE",
   "review_status": "PENDING_HUMAN_REVIEW_INTEGRATION",
   "source_archive": "data/storico_daily.csv",
-  "source_archive_sha256": "f4c95b5af52299e9eea2604e83eb19fd2b1c90901990e5c615cbeb7f38957cf2",
-  "target_count": 3425,
+  "source_archive_sha256": "6838a83fdbb03ffd5a21cdf6be7eadd34af70bdfe5e2d20af9d469b5f4245ed7",
+  "target_count": 3427,
   "first_date": "2017-07-17",
-  "last_date": "2026-12-01",
+  "last_date": "2026-12-03",
   "minimum_prior_history": 50,
-  "scored_targets": 3375,
+  "scored_targets": 3377,
   "feature_count": 27,
   "features": [
     "freq_5",
@@ -681,9 +681,9 @@
   "formula_grammar": "all 5-feature equal-weight combinations",
   "scoring_rule": "per target, z-score each of the 27 features over numbers 1..40, then average each unordered 5-feature subset",
   "metrics_rows": 242190,
-  "target_ledger_rows": 3375,
+  "target_ledger_rows": 3377,
   "split_counts": {
-    "discovery": 2025,
+    "discovery": 2027,
     "validation": 675,
     "blind_oos": 675
   },
@@ -704,91 +704,91 @@
     {
       "formula_id": "P5_04_07_13_17_22",
       "features": "freq_100+freq_all+gap_sd+neighbor_pm1_history+lag_5",
-      "mean_number_hits_top5": 0.12948148148148148,
-      "mean_number_hits_top10": 0.26844444444444443,
+      "mean_number_hits_top5": 0.13007407407407406,
+      "mean_number_hits_top10": 0.269037037037037,
       "mean_number_hits_top20": 0.5122962962962962,
-      "mean_rank_of_actual_numbers": 20.16948148148148,
+      "mean_rank_of_actual_numbers": 20.159407407407407,
       "holm_p_max_endpoint_family": 1.0
     },
     {
       "formula_id": "P5_04_07_13_18_22",
       "features": "freq_100+freq_all+gap_sd+neighbor_pm2_history+lag_5",
-      "mean_number_hits_top5": 0.13155555555555556,
-      "mean_number_hits_top10": 0.27111111111111114,
+      "mean_number_hits_top5": 0.13244444444444445,
+      "mean_number_hits_top10": 0.2717037037037037,
       "mean_number_hits_top20": 0.5140740740740741,
-      "mean_rank_of_actual_numbers": 20.172444444444444,
+      "mean_rank_of_actual_numbers": 20.161185185185186,
       "holm_p_max_endpoint_family": 1.0
     },
     {
       "formula_id": "P5_06_07_13_16_18",
       "features": "freq_500+freq_all+gap_sd+pair_count_with_last_draw+neighbor_pm2_history",
-      "mean_number_hits_top5": 0.11911111111111111,
+      "mean_number_hits_top5": 0.1194074074074074,
       "mean_number_hits_top10": 0.2562962962962963,
-      "mean_number_hits_top20": 0.5197037037037037,
-      "mean_rank_of_actual_numbers": 20.178074074074075,
-      "holm_p_max_endpoint_family": 1.0
-    },
-    {
-      "formula_id": "P5_06_07_13_18_22",
-      "features": "freq_500+freq_all+gap_sd+neighbor_pm2_history+lag_5",
-      "mean_number_hits_top5": 0.13185185185185186,
-      "mean_number_hits_top10": 0.26162962962962966,
-      "mean_number_hits_top20": 0.5152592592592593,
-      "mean_rank_of_actual_numbers": 20.192592592592593,
-      "holm_p_max_endpoint_family": 1.0
-    },
-    {
-      "formula_id": "P5_06_07_13_18_20",
-      "features": "freq_500+freq_all+gap_sd+neighbor_pm2_history+lag_2",
-      "mean_number_hits_top5": 0.1288888888888889,
-      "mean_number_hits_top10": 0.2548148148148148,
-      "mean_number_hits_top20": 0.5170370370370371,
-      "mean_rank_of_actual_numbers": 20.197333333333333,
+      "mean_number_hits_top20": 0.5205925925925926,
+      "mean_rank_of_actual_numbers": 20.164444444444445,
       "holm_p_max_endpoint_family": 1.0
     },
     {
       "formula_id": "P5_04_06_07_13_16",
       "features": "freq_100+freq_500+freq_all+gap_sd+pair_count_with_last_draw",
-      "mean_number_hits_top5": 0.13007407407407406,
-      "mean_number_hits_top10": 0.25303703703703706,
-      "mean_number_hits_top20": 0.5137777777777778,
-      "mean_rank_of_actual_numbers": 20.20148148148148,
+      "mean_number_hits_top5": 0.13096296296296298,
+      "mean_number_hits_top10": 0.25333333333333335,
+      "mean_number_hits_top20": 0.5143703703703704,
+      "mean_rank_of_actual_numbers": 20.17837037037037,
       "holm_p_max_endpoint_family": 1.0
     },
     {
-      "formula_id": "P5_05_07_13_20_22",
-      "features": "freq_250+freq_all+gap_sd+lag_2+lag_5",
-      "mean_number_hits_top5": 0.13096296296296298,
-      "mean_number_hits_top10": 0.2577777777777778,
+      "formula_id": "P5_04_07_13_16_18",
+      "features": "freq_100+freq_all+gap_sd+pair_count_with_last_draw+neighbor_pm2_history",
+      "mean_number_hits_top5": 0.1345185185185185,
+      "mean_number_hits_top10": 0.2574814814814815,
+      "mean_number_hits_top20": 0.5161481481481481,
+      "mean_rank_of_actual_numbers": 20.187555555555555,
+      "holm_p_max_endpoint_family": 1.0
+    },
+    {
+      "formula_id": "P5_06_07_13_18_22",
+      "features": "freq_500+freq_all+gap_sd+neighbor_pm2_history+lag_5",
+      "mean_number_hits_top5": 0.13214814814814815,
+      "mean_number_hits_top10": 0.26222222222222225,
       "mean_number_hits_top20": 0.5152592592592593,
-      "mean_rank_of_actual_numbers": 20.202074074074073,
+      "mean_rank_of_actual_numbers": 20.188148148148148,
       "holm_p_max_endpoint_family": 1.0
     },
     {
       "formula_id": "P5_06_13_16_17_18",
       "features": "freq_500+gap_sd+pair_count_with_last_draw+neighbor_pm1_history+neighbor_pm2_history",
-      "mean_number_hits_top5": 0.12385185185185185,
+      "mean_number_hits_top5": 0.12474074074074074,
       "mean_number_hits_top10": 0.25985185185185183,
+      "mean_number_hits_top20": 0.5090370370370371,
+      "mean_rank_of_actual_numbers": 20.189037037037036,
+      "holm_p_max_endpoint_family": 1.0
+    },
+    {
+      "formula_id": "P5_05_13_16_17_18",
+      "features": "freq_250+gap_sd+pair_count_with_last_draw+neighbor_pm1_history+neighbor_pm2_history",
+      "mean_number_hits_top5": 0.12977777777777777,
+      "mean_number_hits_top10": 0.2660740740740741,
+      "mean_number_hits_top20": 0.5170370370370371,
+      "mean_rank_of_actual_numbers": 20.191111111111113,
+      "holm_p_max_endpoint_family": 1.0
+    },
+    {
+      "formula_id": "P5_04_06_07_13_22",
+      "features": "freq_100+freq_500+freq_all+gap_sd+lag_5",
+      "mean_number_hits_top5": 0.1277037037037037,
+      "mean_number_hits_top10": 0.261037037037037,
+      "mean_number_hits_top20": 0.5161481481481481,
+      "mean_rank_of_actual_numbers": 20.192592592592593,
+      "holm_p_max_endpoint_family": 1.0
+    },
+    {
+      "formula_id": "P5_05_06_07_13_16",
+      "features": "freq_250+freq_500+freq_all+gap_sd+pair_count_with_last_draw",
+      "mean_number_hits_top5": 0.13214814814814815,
+      "mean_number_hits_top10": 0.25303703703703706,
       "mean_number_hits_top20": 0.5087407407407407,
-      "mean_rank_of_actual_numbers": 20.20237037037037,
-      "holm_p_max_endpoint_family": 1.0
-    },
-    {
-      "formula_id": "P5_06_07_13_16_20",
-      "features": "freq_500+freq_all+gap_sd+pair_count_with_last_draw+lag_2",
-      "mean_number_hits_top5": 0.12503703703703703,
-      "mean_number_hits_top10": 0.24888888888888888,
-      "mean_number_hits_top20": 0.5137777777777778,
-      "mean_rank_of_actual_numbers": 20.202962962962964,
-      "holm_p_max_endpoint_family": 1.0
-    },
-    {
-      "formula_id": "P5_05_07_13_16_20",
-      "features": "freq_250+freq_all+gap_sd+pair_count_with_last_draw+lag_2",
-      "mean_number_hits_top5": 0.13155555555555556,
-      "mean_number_hits_top10": 0.2562962962962963,
-      "mean_number_hits_top20": 0.5164444444444445,
-      "mean_rank_of_actual_numbers": 20.205925925925925,
+      "mean_rank_of_actual_numbers": 20.192888888888888,
       "holm_p_max_endpoint_family": 1.0
     }
   ],
@@ -796,91 +796,91 @@
     {
       "formula_id": "P5_03_04_06_09_18",
       "features": "freq_50+freq_100+freq_500+trend_10_vs_100+neighbor_pm2_history",
-      "mean_number_hits_top5": 0.14429629629629628,
-      "mean_number_hits_top10": 0.25896296296296295,
-      "mean_number_hits_top20": 0.5007407407407407,
-      "mean_rank_of_actual_numbers": 20.456888888888887,
+      "mean_number_hits_top5": 0.1448888888888889,
+      "mean_number_hits_top10": 0.25985185185185183,
+      "mean_number_hits_top20": 0.5019259259259259,
+      "mean_rank_of_actual_numbers": 20.432296296296297,
       "holm_p_max_endpoint_family": 1.0
     },
     {
       "formula_id": "P5_01_03_04_06_18",
       "features": "freq_10+freq_50+freq_100+freq_500+neighbor_pm2_history",
-      "mean_number_hits_top5": 0.1434074074074074,
-      "mean_number_hits_top10": 0.25896296296296295,
-      "mean_number_hits_top20": 0.5004444444444445,
-      "mean_rank_of_actual_numbers": 20.425185185185185,
+      "mean_number_hits_top5": 0.14429629629629628,
+      "mean_number_hits_top10": 0.25985185185185183,
+      "mean_number_hits_top20": 0.5016296296296296,
+      "mean_rank_of_actual_numbers": 20.400296296296297,
       "holm_p_max_endpoint_family": 1.0
     },
     {
       "formula_id": "P5_03_04_06_18_26",
       "features": "freq_50+freq_100+freq_500+neighbor_pm2_history+recent_10",
-      "mean_number_hits_top5": 0.1434074074074074,
-      "mean_number_hits_top10": 0.25896296296296295,
-      "mean_number_hits_top20": 0.5004444444444445,
-      "mean_rank_of_actual_numbers": 20.425185185185185,
+      "mean_number_hits_top5": 0.14429629629629628,
+      "mean_number_hits_top10": 0.25985185185185183,
+      "mean_number_hits_top20": 0.5016296296296296,
+      "mean_rank_of_actual_numbers": 20.400296296296297,
       "holm_p_max_endpoint_family": 1.0
     },
     {
       "formula_id": "P5_03_05_07_13_17",
       "features": "freq_50+freq_250+freq_all+gap_sd+neighbor_pm1_history",
-      "mean_number_hits_top5": 0.1428148148148148,
-      "mean_number_hits_top10": 0.2645925925925926,
+      "mean_number_hits_top5": 0.144,
+      "mean_number_hits_top10": 0.2651851851851852,
       "mean_number_hits_top20": 0.5087407407407407,
-      "mean_rank_of_actual_numbers": 20.31348148148148,
+      "mean_rank_of_actual_numbers": 20.296296296296298,
       "holm_p_max_endpoint_family": 1.0
     },
     {
       "formula_id": "P5_03_05_06_17_18",
       "features": "freq_50+freq_250+freq_500+neighbor_pm1_history+neighbor_pm2_history",
-      "mean_number_hits_top5": 0.14251851851851852,
-      "mean_number_hits_top10": 0.2577777777777778,
-      "mean_number_hits_top20": 0.5063703703703704,
-      "mean_rank_of_actual_numbers": 20.328592592592592,
+      "mean_number_hits_top5": 0.1434074074074074,
+      "mean_number_hits_top10": 0.25925925925925924,
+      "mean_number_hits_top20": 0.5072592592592593,
+      "mean_rank_of_actual_numbers": 20.304296296296297,
       "holm_p_max_endpoint_family": 1.0
     },
     {
       "formula_id": "P5_01_04_05_16_18",
       "features": "freq_10+freq_100+freq_250+pair_count_with_last_draw+neighbor_pm2_history",
-      "mean_number_hits_top5": 0.14192592592592593,
-      "mean_number_hits_top10": 0.264,
-      "mean_number_hits_top20": 0.5081481481481481,
-      "mean_rank_of_actual_numbers": 20.313185185185183,
+      "mean_number_hits_top5": 0.1431111111111111,
+      "mean_number_hits_top10": 0.2651851851851852,
+      "mean_number_hits_top20": 0.5087407407407407,
+      "mean_rank_of_actual_numbers": 20.288296296296295,
       "holm_p_max_endpoint_family": 1.0
     },
     {
       "formula_id": "P5_04_05_16_18_26",
       "features": "freq_100+freq_250+pair_count_with_last_draw+neighbor_pm2_history+recent_10",
-      "mean_number_hits_top5": 0.14192592592592593,
-      "mean_number_hits_top10": 0.264,
-      "mean_number_hits_top20": 0.5081481481481481,
-      "mean_rank_of_actual_numbers": 20.313185185185183,
-      "holm_p_max_endpoint_family": 1.0
-    },
-    {
-      "formula_id": "P5_01_03_04_06_17",
-      "features": "freq_10+freq_50+freq_100+freq_500+neighbor_pm1_history",
-      "mean_number_hits_top5": 0.14192592592592593,
-      "mean_number_hits_top10": 0.25985185185185183,
-      "mean_number_hits_top20": 0.49955555555555553,
-      "mean_rank_of_actual_numbers": 20.437333333333335,
-      "holm_p_max_endpoint_family": 1.0
-    },
-    {
-      "formula_id": "P5_03_04_06_17_26",
-      "features": "freq_50+freq_100+freq_500+neighbor_pm1_history+recent_10",
-      "mean_number_hits_top5": 0.14192592592592593,
-      "mean_number_hits_top10": 0.25985185185185183,
-      "mean_number_hits_top20": 0.49955555555555553,
-      "mean_rank_of_actual_numbers": 20.437333333333335,
+      "mean_number_hits_top5": 0.1431111111111111,
+      "mean_number_hits_top10": 0.2651851851851852,
+      "mean_number_hits_top20": 0.5087407407407407,
+      "mean_rank_of_actual_numbers": 20.288296296296295,
       "holm_p_max_endpoint_family": 1.0
     },
     {
       "formula_id": "P5_01_04_05_16_19",
       "features": "freq_10+freq_100+freq_250+pair_count_with_last_draw+lag_1",
-      "mean_number_hits_top5": 0.14192592592592593,
-      "mean_number_hits_top10": 0.2604444444444444,
-      "mean_number_hits_top20": 0.5010370370370371,
-      "mean_rank_of_actual_numbers": 20.444444444444443,
+      "mean_number_hits_top5": 0.1431111111111111,
+      "mean_number_hits_top10": 0.261037037037037,
+      "mean_number_hits_top20": 0.5013333333333333,
+      "mean_rank_of_actual_numbers": 20.42162962962963,
+      "holm_p_max_endpoint_family": 1.0
+    },
+    {
+      "formula_id": "P5_04_05_16_19_26",
+      "features": "freq_100+freq_250+pair_count_with_last_draw+lag_1+recent_10",
+      "mean_number_hits_top5": 0.1431111111111111,
+      "mean_number_hits_top10": 0.261037037037037,
+      "mean_number_hits_top20": 0.5013333333333333,
+      "mean_rank_of_actual_numbers": 20.42162962962963,
+      "holm_p_max_endpoint_family": 1.0
+    },
+    {
+      "formula_id": "P5_03_05_07_17_23",
+      "features": "freq_50+freq_250+freq_all+neighbor_pm1_history+lag_10",
+      "mean_number_hits_top5": 0.1428148148148148,
+      "mean_number_hits_top10": 0.2642962962962963,
+      "mean_number_hits_top20": 0.49777777777777776,
+      "mean_rank_of_actual_numbers": 20.43259259259259,
       "holm_p_max_endpoint_family": 1.0
     }
   ],
@@ -908,7 +908,7 @@
       "reports/sequence_agent/per_number_condition_5plus_formula_metrics_part_08.csv"
     ],
     "metrics_manifest": "reports/sequence_agent/per_number_condition_5plus_formula_metrics_manifest.json",
-    "metrics_parts_manifest_sha256": "910820c323cf10d4ecb29cff7b3f47afe6d09cc37aaa294310958b4025501e18"
+    "metrics_parts_manifest_sha256": "80867fe9445e9422ffbb4ad4607c213e80c13d89f2001ba7654ea9163569e3a4"
   },
   "metrics_storage": "chunked_csv_parts",
   "metrics_parts": [
@@ -918,8 +918,8 @@
       "rows": 30000,
       "row_start_inclusive": 0,
       "row_end_exclusive": 30000,
-      "bytes": 8087595,
-      "sha256": "c3f32b19535337dbc32d4898886f6c8db347ca2026af0db9837a7643cc7a0005"
+      "bytes": 8079525,
+      "sha256": "bf755052a97912cdd55e34ad37b3ebe247a1b582ef47e7efa4ac74132a205e8f"
     },
     {
       "part_index": 1,
@@ -927,8 +927,8 @@
       "rows": 30000,
       "row_start_inclusive": 30000,
       "row_end_exclusive": 60000,
-      "bytes": 8148391,
-      "sha256": "85de8279d49cb4b588e32f3d406ee9b5322db9bbc3a6bca931ccad1bcd0d43db"
+      "bytes": 8143008,
+      "sha256": "8611d208016c5ee3722903ced82ecb3d5d1bf0d4640411f6c1addbe886481482"
     },
     {
       "part_index": 2,
@@ -936,8 +936,8 @@
       "rows": 30000,
       "row_start_inclusive": 60000,
       "row_end_exclusive": 90000,
-      "bytes": 8088807,
-      "sha256": "d96a8e0e4aac775e5c4d12bad205eabf8867847a804d582e94df3d7de6de7c26"
+      "bytes": 8085068,
+      "sha256": "87f016a784ce3537a04fad7706fc28d4380698214b9a53ed15b93c0a0059b663"
     },
     {
       "part_index": 3,
@@ -945,8 +945,8 @@
       "rows": 30000,
       "row_start_inclusive": 90000,
       "row_end_exclusive": 120000,
-      "bytes": 7749591,
-      "sha256": "884302e03a7674a2a1c9c390e9ae453364124d868a4de8705a28c917b45c9b67"
+      "bytes": 7749444,
+      "sha256": "600e8ae1a00c55aca8b0e814f2a2b31e9756f7fad41b2c7eff69b3e4cbe4b894"
     },
     {
       "part_index": 4,
@@ -954,8 +954,8 @@
       "rows": 30000,
       "row_start_inclusive": 120000,
       "row_end_exclusive": 150000,
-      "bytes": 7849000,
-      "sha256": "75bafe0570fb055a10110c4c7934e7a403acaa6d5d63041548dfcdb46e22ea6c"
+      "bytes": 7848439,
+      "sha256": "09e6d96b810357ae0eecdbba4130c95cad6afe3efd502b9df7c3505cd95d0624"
     },
     {
       "part_index": 5,
@@ -963,8 +963,8 @@
       "rows": 30000,
       "row_start_inclusive": 150000,
       "row_end_exclusive": 180000,
-      "bytes": 7877737,
-      "sha256": "e1c48f9570c54619f0a86a65ca4db0e01347a3ffaa9ab4ca2316e86e10f715e1"
+      "bytes": 7874361,
+      "sha256": "438832fdad3b845dc5de72edfec6a2ad1ce3137b68d6de6ecfaf54f7beae5663"
     },
     {
       "part_index": 6,
@@ -972,8 +972,8 @@
       "rows": 30000,
       "row_start_inclusive": 180000,
       "row_end_exclusive": 210000,
-      "bytes": 7880451,
-      "sha256": "0bf95d029e96bf3122b0f87eeb9239a0f03ea1a64bd156782562f28064dc421c"
+      "bytes": 7881755,
+      "sha256": "09c0b95dd4f9305532011542700b18cf85725608958fdbd78eee40abcdcd652d"
     },
     {
       "part_index": 7,
@@ -981,8 +981,8 @@
       "rows": 30000,
       "row_start_inclusive": 210000,
       "row_end_exclusive": 240000,
-      "bytes": 7955138,
-      "sha256": "f47e1b6aaefde61423cfd3aa43ccb53ae7b842cb728a7958538fb03afb287b94"
+      "bytes": 7954317,
+      "sha256": "3fb103a93749a2a63eca49423b42579c07eed666c3eb891155ca5e866943ed06"
     },
     {
       "part_index": 8,
@@ -990,8 +990,8 @@
       "rows": 2190,
       "row_start_inclusive": 240000,
       "row_end_exclusive": 242190,
-      "bytes": 578020,
-      "sha256": "ca7fa7de20034dc433a7fd54b25ae9d9d04222e8fb6ea29fd0ace0e2a8f24de7"
+      "bytes": 577823,
+      "sha256": "7b0494afdc0da283f4b8e39831525a665b3626aee78e20c9e5b6a475cdf06d74"
     }
   ]
 }
