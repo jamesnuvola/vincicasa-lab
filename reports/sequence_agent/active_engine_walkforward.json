@@ -3,17 +3,17 @@
   "validation_status": "EXPLORATORY_NOT_PROMOTABLE",
   "model_id": "APP::SONAR_HYBRID_RECENCY_ANALOG_FULL_HISTORY",
   "model_version": "hybrid-recency-analog-full-history-v2",
-  "implementation_commit": "b2df43e284072b21a40a6c5ff2cc89d6771923a9",
+  "implementation_commit": "a461611016bcfc8254db67f1d53936e50cf40166",
   "implementation_source_blob_sha": "7ccb9a2abfe452ec535913b70225bc109f692304",
   "source": "data/storico_daily.csv",
-  "source_git_blob_sha": "ee8eb60ee40eddcbeee801edc63b8371d0fd0962",
-  "generated_at_utc": "2026-12-11T03:30:52.417Z",
+  "source_git_blob_sha": "0dbc99796bfbee11ef1b2d414cbe3e8239c05742",
+  "generated_at_utc": "2026-12-11T20:55:47.555Z",
   "data": {
     "first_date": "2017-07-17",
-    "last_date": "2026-12-09",
-    "total_draws": 3433,
+    "last_date": "2026-12-10",
+    "total_draws": 3434,
     "min_history_before_target": 200,
-    "walk_forward_targets": 3233
+    "walk_forward_targets": 3234
   },
   "method": {
     "weights": {
@@ -42,24 +42,24 @@
   },
   "splits": {
     "discovery": {
-      "targets": 1939,
+      "targets": 1940,
       "first_target": "2018-02-02",
-      "last_target": "2023-05-25",
-      "mean_hits_top5": 0.638473,
-      "mean_hits_top10": 1.24755,
-      "mean_hits_top20": 2.520371,
+      "last_target": "2023-05-26",
+      "mean_hits_top5": 0.63866,
+      "mean_hits_top10": 1.247423,
+      "mean_hits_top20": 2.520619,
       "top20_5of5": 51,
       "top10_5of5": 1,
       "top5_5of5": 0,
       "top20_4plus": 330,
-      "top20_5of5_random_expected": 45.686764,
-      "top20_5of5_binomial_p_unadjusted_one_sided": 0.23201643,
+      "top20_5of5_random_expected": 45.710326,
+      "top20_5of5_binomial_p_unadjusted_one_sided": 0.23311464,
       "top20_5of5_bonferroni_family_43": 1
     },
     "validation": {
       "targets": 647,
-      "first_target": "2023-05-26",
-      "last_target": "2025-03-02",
+      "first_target": "2023-05-27",
+      "last_target": "2025-03-03",
       "mean_hits_top5": 0.647604,
       "mean_hits_top10": 1.264297,
       "mean_hits_top20": 2.459042,
@@ -73,11 +73,11 @@
     },
     "oos": {
       "targets": 647,
-      "first_target": "2025-03-03",
-      "last_target": "2026-12-09",
+      "first_target": "2025-03-04",
+      "last_target": "2026-12-10",
       "mean_hits_top5": 0.627512,
       "mean_hits_top10": 1.302937,
-      "mean_hits_top20": 2.496136,
+      "mean_hits_top20": 2.49459,
       "top20_5of5": 17,
       "top10_5of5": 0,
       "top5_5of5": 0,
@@ -88,18 +88,18 @@
     }
   },
   "overall": {
-    "targets": 3233,
+    "targets": 3234,
     "first_target": "2018-02-02",
-    "last_target": "2026-12-09",
-    "mean_hits_top5": 0.638107,
-    "mean_hits_top10": 1.261986,
-    "mean_hits_top20": 2.503248,
+    "last_target": "2026-12-10",
+    "mean_hits_top5": 0.638219,
+    "mean_hits_top10": 1.261905,
+    "mean_hits_top20": 2.503092,
     "top20_5of5": 81,
     "top10_5of5": 1,
     "top5_5of5": 0,
     "top20_4plus": 533,
-    "top20_5of5_random_expected": 76.176022,
-    "top20_5of5_binomial_p_unadjusted_one_sided": 0.30324033,
+    "top20_5of5_random_expected": 76.199584,
+    "top20_5of5_binomial_p_unadjusted_one_sided": 0.30420539,
     "top20_5of5_bonferroni_family_43": 1
   },
   "current_frozen_forecast": {
@@ -154,7 +154,7 @@
       26,
       36
     ],
-    "status": "FROZEN_PENDING",
+    "status": "EVALUATED",
     "exact_top20_matches_committed_ui": true,
     "top5_set_matches_committed_ui": true,
     "freeze_created_this_run": false
@@ -1024,12 +1024,18 @@
         "target_date": "2026-12-10",
         "frozen_at": "2026-12-10T10:40:46+01:00",
         "history_cutoff": "2026-12-09",
-        "status": "FROZEN_PENDING",
+        "status": "EVALUATED",
         "frozen_before_nominal_target": true,
         "cutoff_matches_previous_day": true,
         "exact_top20_matches_committed_ui": true,
         "top5_set_matches_committed_ui": true,
-        "stored_actual_numbers": [],
+        "stored_actual_numbers": [
+          12,
+          18,
+          26,
+          28,
+          39
+        ],
         "eligible_for_exact_engine_prospective_primary": true,
         "preserved_without_rewrite": true
       }
