@@ -3,17 +3,17 @@
   "validation_status": "EXPLORATORY_NOT_PROMOTABLE",
   "model_id": "APP::SONAR_HYBRID_RECENCY_ANALOG_FULL_HISTORY",
   "model_version": "hybrid-recency-analog-full-history-v2",
-  "implementation_commit": "fee2738bebec66d2159fb1640a4fc5a55b24bc8c",
+  "implementation_commit": "f6d7161dd572f58d3e9ecadc604858ec66ef7aa4",
   "implementation_source_blob_sha": "7ccb9a2abfe452ec535913b70225bc109f692304",
   "source": "data/storico_daily.csv",
-  "source_git_blob_sha": "406343e1e6244e444182c90b66e54e7eba4e3f3d",
-  "generated_at_utc": "2026-12-14T07:56:30.323Z",
+  "source_git_blob_sha": "2ba6a12c2dec3bda569a3194d9e6ab3f29f7e501",
+  "generated_at_utc": "2026-12-15T05:11:21.845Z",
   "data": {
     "first_date": "2017-07-17",
-    "last_date": "2026-12-12",
-    "total_draws": 3436,
+    "last_date": "2026-12-13",
+    "total_draws": 3437,
     "min_history_before_target": 200,
-    "walk_forward_targets": 3236
+    "walk_forward_targets": 3237
   },
   "method": {
     "weights": {
@@ -42,25 +42,25 @@
   },
   "splits": {
     "discovery": {
-      "targets": 1941,
+      "targets": 1942,
       "first_target": "2018-02-02",
-      "last_target": "2023-05-27",
-      "mean_hits_top5": 0.638846,
-      "mean_hits_top10": 1.24781,
-      "mean_hits_top20": 2.520866,
+      "last_target": "2023-05-28",
+      "mean_hits_top5": 0.639032,
+      "mean_hits_top10": 1.247683,
+      "mean_hits_top20": 2.521112,
       "top20_5of5": 51,
       "top10_5of5": 1,
       "top5_5of5": 0,
       "top20_4plus": 330,
-      "top20_5of5_random_expected": 45.733888,
-      "top20_5of5_binomial_p_unadjusted_one_sided": 0.23421534,
+      "top20_5of5_random_expected": 45.75745,
+      "top20_5of5_binomial_p_unadjusted_one_sided": 0.23531853,
       "top20_5of5_bonferroni_family_43": 1
     },
     "validation": {
       "targets": 647,
-      "first_target": "2023-05-28",
-      "last_target": "2025-03-04",
-      "mean_hits_top5": 0.647604,
+      "first_target": "2023-05-29",
+      "last_target": "2025-03-05",
+      "mean_hits_top5": 0.646059,
       "mean_hits_top10": 1.262751,
       "mean_hits_top20": 2.455951,
       "top20_5of5": 13,
@@ -73,11 +73,11 @@
     },
     "oos": {
       "targets": 648,
-      "first_target": "2025-03-05",
-      "last_target": "2026-12-12",
-      "mean_hits_top5": 0.625,
+      "first_target": "2025-03-06",
+      "last_target": "2026-12-13",
+      "mean_hits_top5": 0.626543,
       "mean_hits_top10": 1.304012,
-      "mean_hits_top20": 2.5,
+      "mean_hits_top20": 2.496914,
       "top20_5of5": 17,
       "top10_5of5": 0,
       "top5_5of5": 0,
@@ -88,18 +88,18 @@
     }
   },
   "overall": {
-    "targets": 3236,
+    "targets": 3237,
     "first_target": "2018-02-02",
-    "last_target": "2026-12-12",
-    "mean_hits_top5": 0.637824,
-    "mean_hits_top10": 1.262052,
-    "mean_hits_top20": 2.503708,
+    "last_target": "2026-12-13",
+    "mean_hits_top5": 0.637936,
+    "mean_hits_top10": 1.261971,
+    "mean_hits_top20": 2.503244,
     "top20_5of5": 81,
     "top10_5of5": 1,
     "top5_5of5": 0,
     "top20_4plus": 534,
-    "top20_5of5_random_expected": 76.246708,
-    "top20_5of5_binomial_p_unadjusted_one_sided": 0.306139,
+    "top20_5of5_random_expected": 76.27027,
+    "top20_5of5_binomial_p_unadjusted_one_sided": 0.30710754,
     "top20_5of5_bonferroni_family_43": 1
   },
   "current_frozen_forecast": {
@@ -154,7 +154,7 @@
       26,
       36
     ],
-    "status": "FROZEN_PENDING",
+    "status": "EVALUATED",
     "exact_top20_matches_committed_ui": true,
     "top5_set_matches_committed_ui": true,
     "freeze_created_this_run": false
@@ -1062,12 +1062,18 @@
         "target_date": "2026-12-13",
         "frozen_at": "2026-12-13T18:46:28+01:00",
         "history_cutoff": "2026-12-12",
-        "status": "FROZEN_PENDING",
+        "status": "EVALUATED",
         "frozen_before_nominal_target": true,
         "cutoff_matches_previous_day": true,
         "exact_top20_matches_committed_ui": true,
         "top5_set_matches_committed_ui": true,
-        "stored_actual_numbers": [],
+        "stored_actual_numbers": [
+          12,
+          25,
+          30,
+          32,
+          35
+        ],
         "eligible_for_exact_engine_prospective_primary": true,
         "preserved_without_rewrite": true
       }
