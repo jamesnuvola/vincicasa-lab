@@ -2,35 +2,35 @@
   "status": "COMPLETE_RETROSPECTIVE_EXPLORATORY",
   "source": "data/storico_daily.csv",
   "first_date": "2017-07-17",
-  "last_date": "2026-12-16",
-  "draws": 3440,
+  "last_date": "2026-12-17",
+  "draws": 3441,
   "warmup_draws": 500,
-  "evaluated_targets": 2940,
+  "evaluated_targets": 2941,
   "same_targets_and_splits": true,
   "global_top20_definition": "Rank numbers by frequency in the previous 100 draws; deterministic ties resolve by smaller number.",
   "raw_positional_union_definition": "Union the top 3 smoothed values for each of P1-P5 before any completion; report raw union size before deduplication (set union) and before filling.",
   "completion_to_20_rule": "Keep the union seeds ranked by summed position-conditioned scores; fill remaining slots with the global trailing-100 frequency ranking until 20 distinct numbers are selected.",
   "raw_positional_union_size": {
-    "targets": 2940,
-    "mean_raw_union_size": 14.61530612244898,
+    "targets": 2941,
+    "mean_raw_union_size": 14.615436926215573,
     "minimum_raw_union_size": 12,
     "maximum_raw_union_size": 15,
     "size_distribution": {
       "12": 5,
       "13": 116,
       "14": 884,
-      "15": 1935
+      "15": 1936
     }
   },
   "overall": {
     "global_top20": {
-      "targets": 2940,
-      "mean_hits": 2.5061224489795917,
+      "targets": 2941,
+      "mean_hits": 2.5062903774226455,
       "hit_distribution": {
         "0": 65,
         "1": 455,
         "2": 924,
-        "3": 985,
+        "3": 986,
         "4": 445,
         "5": 66
       },
@@ -38,22 +38,22 @@
       "top20_4plus": 511
     },
     "position_seed_mix_top20": {
-      "targets": 2940,
-      "mean_hits": 2.50578231292517,
+      "targets": 2941,
+      "mean_hits": 2.505950357021421,
       "hit_distribution": {
         "0": 77,
         "1": 439,
         "2": 947,
-        "3": 955,
+        "3": 956,
         "4": 441,
         "5": 81
       },
       "top20_5of5": 81,
       "top20_4plus": 522
     },
-    "mean_hit_delta_mix_minus_global": -0.00034013605442151373,
+    "mean_hit_delta_mix_minus_global": -0.00034002040122427246,
     "random_top20_5of5_baseline_rate": 0.02356202356202356,
-    "random_top20_5of5_expected_count": 69.27234927234927
+    "random_top20_5of5_expected_count": 69.2959112959113
   },
   "chronological_splits": {
     "discovery": {
@@ -144,26 +144,26 @@
       "random_top20_5of5_expected_count": 13.854469854469855
     },
     "oos": {
-      "targets": 588,
+      "targets": 589,
       "raw_positional_union_size": {
-        "targets": 588,
-        "mean_raw_union_size": 14.646258503401361,
+        "targets": 589,
+        "mean_raw_union_size": 14.64685908319185,
         "minimum_raw_union_size": 13,
         "maximum_raw_union_size": 15,
         "size_distribution": {
           "13": 23,
           "14": 162,
-          "15": 403
+          "15": 404
         }
       },
       "global_top20": {
-        "targets": 588,
-        "mean_hits": 2.4863945578231292,
+        "targets": 589,
+        "mean_hits": 2.487266553480475,
         "hit_distribution": {
           "0": 16,
           "1": 97,
           "2": 176,
-          "3": 195,
+          "3": 196,
           "4": 92,
           "5": 12
         },
@@ -171,25 +171,25 @@
         "top20_4plus": 104
       },
       "position_seed_mix_top20": {
-        "targets": 588,
-        "mean_hits": 2.503401360544218,
+        "targets": 589,
+        "mean_hits": 2.504244482173175,
         "hit_distribution": {
           "0": 19,
           "1": 82,
           "2": 196,
-          "3": 182,
+          "3": 183,
           "4": 93,
           "5": 16
         },
         "top20_5of5": 16,
         "top20_4plus": 109
       },
-      "random_top20_5of5_expected_count": 13.854469854469855
+      "random_top20_5of5_expected_count": 13.878031878031878
     }
   },
   "per_target_paired": {
     "mix_better": 700,
-    "tie": 1504,
+    "tie": 1505,
     "global_better": 736
   },
   "guardrail": "All forecasts are pre-target. Retrospective OOS is exploratory and does not authorize promotion."
