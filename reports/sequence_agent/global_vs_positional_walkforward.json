@@ -2,34 +2,34 @@
   "status": "COMPLETE_RETROSPECTIVE_EXPLORATORY",
   "source": "data/storico_daily.csv",
   "first_date": "2017-07-17",
-  "last_date": "2026-12-19",
-  "draws": 3443,
+  "last_date": "2026-12-20",
+  "draws": 3444,
   "warmup_draws": 500,
-  "evaluated_targets": 2943,
+  "evaluated_targets": 2944,
   "same_targets_and_splits": true,
   "global_top20_definition": "Rank numbers by frequency in the previous 100 draws; deterministic ties resolve by smaller number.",
   "raw_positional_union_definition": "Union the top 3 smoothed values for each of P1-P5 before any completion; report raw union size before deduplication (set union) and before filling.",
   "completion_to_20_rule": "Keep the union seeds ranked by summed position-conditioned scores; fill remaining slots with the global trailing-100 frequency ranking until 20 distinct numbers are selected.",
   "raw_positional_union_size": {
-    "targets": 2943,
-    "mean_raw_union_size": 14.615018688413183,
+    "targets": 2944,
+    "mean_raw_union_size": 14.614809782608695,
     "minimum_raw_union_size": 12,
     "maximum_raw_union_size": 15,
     "size_distribution": {
       "12": 5,
       "13": 116,
-      "14": 886,
+      "14": 887,
       "15": 1936
     }
   },
   "overall": {
     "global_top20": {
-      "targets": 2943,
-      "mean_hits": 2.506625891946993,
+      "targets": 2944,
+      "mean_hits": 2.506453804347826,
       "hit_distribution": {
         "0": 65,
         "1": 455,
-        "2": 924,
+        "2": 925,
         "3": 988,
         "4": 445,
         "5": 66
@@ -38,11 +38,11 @@
       "top20_4plus": 511
     },
     "position_seed_mix_top20": {
-      "targets": 2943,
-      "mean_hits": 2.5069656812776078,
+      "targets": 2944,
+      "mean_hits": 2.506453804347826,
       "hit_distribution": {
         "0": 77,
-        "1": 439,
+        "1": 440,
         "2": 947,
         "3": 956,
         "4": 443,
@@ -51,32 +51,32 @@
       "top20_5of5": 81,
       "top20_4plus": 524
     },
-    "mean_hit_delta_mix_minus_global": 0.0003397893306149591,
+    "mean_hit_delta_mix_minus_global": 0.0,
     "random_top20_5of5_baseline_rate": 0.02356202356202356,
-    "random_top20_5of5_expected_count": 69.34303534303534
+    "random_top20_5of5_expected_count": 69.36659736659736
   },
   "chronological_splits": {
     "discovery": {
-      "targets": 1765,
+      "targets": 1766,
       "raw_positional_union_size": {
-        "targets": 1765,
-        "mean_raw_union_size": 14.605099150141642,
+        "targets": 1766,
+        "mean_raw_union_size": 14.605322763306908,
         "minimum_raw_union_size": 12,
         "maximum_raw_union_size": 15,
         "size_distribution": {
           "12": 5,
           "13": 73,
           "14": 536,
-          "15": 1151
+          "15": 1152
         }
       },
       "global_top20": {
-        "targets": 1765,
-        "mean_hits": 2.5325779036827196,
+        "targets": 1766,
+        "mean_hits": 2.5322763306908267,
         "hit_distribution": {
           "0": 37,
           "1": 256,
-          "2": 565,
+          "2": 566,
           "3": 588,
           "4": 275,
           "5": 44
@@ -85,32 +85,32 @@
         "top20_4plus": 319
       },
       "position_seed_mix_top20": {
-        "targets": 1765,
-        "mean_hits": 2.5104815864022663,
+        "targets": 1766,
+        "mean_hits": 2.5107587768969424,
         "hit_distribution": {
           "0": 46,
           "1": 267,
           "2": 561,
-          "3": 575,
+          "3": 576,
           "4": 263,
           "5": 53
         },
         "top20_5of5": 53,
         "top20_4plus": 316
       },
-      "random_top20_5of5_expected_count": 41.586971586971586
+      "random_top20_5of5_expected_count": 41.61053361053361
     },
     "validation": {
       "targets": 589,
       "raw_positional_union_size": {
         "targets": 589,
-        "mean_raw_union_size": 14.612903225806452,
+        "mean_raw_union_size": 14.611205432937181,
         "minimum_raw_union_size": 13,
         "maximum_raw_union_size": 15,
         "size_distribution": {
           "13": 20,
-          "14": 188,
-          "15": 381
+          "14": 189,
+          "15": 380
         }
       },
       "global_top20": {
@@ -129,12 +129,12 @@
       },
       "position_seed_mix_top20": {
         "targets": 589,
-        "mean_hits": 2.492359932088285,
+        "mean_hits": 2.4906621392190154,
         "hit_distribution": {
           "0": 12,
           "1": 91,
-          "2": 190,
-          "3": 199,
+          "2": 191,
+          "3": 198,
           "4": 85,
           "5": 12
         },
@@ -172,11 +172,11 @@
       },
       "position_seed_mix_top20": {
         "targets": 589,
-        "mean_hits": 2.5110356536502545,
+        "mean_hits": 2.5093378607809846,
         "hit_distribution": {
           "0": 19,
-          "1": 81,
-          "2": 196,
+          "1": 82,
+          "2": 195,
           "3": 182,
           "4": 95,
           "5": 16
@@ -190,7 +190,7 @@
   "per_target_paired": {
     "mix_better": 702,
     "tie": 1505,
-    "global_better": 736
+    "global_better": 737
   },
   "guardrail": "All forecasts are pre-target. Retrospective OOS is exploratory and does not authorize promotion."
 }
