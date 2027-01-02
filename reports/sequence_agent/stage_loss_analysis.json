@@ -1,13 +1,13 @@
 {
   "status": "COMPLETE_RETROSPECTIVE_DIAGNOSTIC",
   "source": "historical_rule_ledger.csv",
-  "targets": 3255,
+  "targets": 3256,
   "first_target": "2018-02-02",
-  "last_target": "2026-12-31",
+  "last_target": "2027-01-01",
   "split_sizes": {
     "discovery": 1953,
     "validation": 651,
-    "oos": 651
+    "oos": 652
   },
   "random_top20_5of5_baseline": 0.02356202356202356,
   "multiple_testing": {
@@ -31,9 +31,9 @@
   "per_target_cascade_ledger": "reports/sequence_agent/cascade_target_hit_ledger.csv",
   "stage_loss_by_configuration": {
     "CHAIN::decay_30>prev_3>arith_3": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
-        "0": 76,
+        "0": 77,
         "1": 471,
         "2": 1064,
         "3": 1087,
@@ -41,7 +41,7 @@
         "5": 77
       },
       "top10_hit_distribution": {
-        "0": 694,
+        "0": 695,
         "1": 1397,
         "2": 873,
         "3": 249,
@@ -49,7 +49,7 @@
         "5": 1
       },
       "top5_hit_distribution": {
-        "0": 1632,
+        "0": 1633,
         "1": 1269,
         "2": 329,
         "3": 25,
@@ -57,19 +57,19 @@
         "5": 0
       },
       "top20_all5": 77,
-      "top20_rate": 0.023655913978494623,
+      "top20_rate": 0.02364864864864865,
       "top10_all5": 1,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.012987012987012988,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 557,
-      "mean_top20_hits": 2.5084485407066053,
-      "mean_top10_hits": 1.2470046082949309,
-      "mean_top5_hits": 0.6150537634408603,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.5016288779912725,
+      "mean_top20_hits": 2.5076781326781328,
+      "mean_top10_hits": 1.2466216216216217,
+      "mean_top5_hits": 0.6148648648648649,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.5027152219518976,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -157,9 +157,9 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
-            "0": 14,
+            "0": 15,
             "1": 103,
             "2": 219,
             "3": 206,
@@ -167,7 +167,7 @@
             "5": 17
           },
           "top10_hit_distribution": {
-            "0": 145,
+            "0": 146,
             "1": 278,
             "2": 178,
             "3": 41,
@@ -175,7 +175,7 @@
             "5": 1
           },
           "top5_hit_distribution": {
-            "0": 346,
+            "0": 347,
             "1": 239,
             "2": 62,
             "3": 4,
@@ -183,36 +183,36 @@
             "5": 0
           },
           "top20_all5": 17,
-          "top20_rate": 0.026113671274961597,
+          "top20_rate": 0.02607361963190184,
           "top10_all5": 1,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.058823529411764705,
           "top5_given_top10_all5": 0.0,
           "top20_4plus": 109,
-          "mean_top20_hits": 2.4761904761904763,
-          "mean_top10_hits": 1.2196620583717357,
-          "mean_top5_hits": 0.576036866359447,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.36796581697140107,
+          "mean_top20_hits": 2.4723926380368098,
+          "mean_top10_hits": 1.2177914110429449,
+          "mean_top5_hits": 0.5751533742331288,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.37029902394243364,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "CHAIN::freq_100>momentum_20_100>return_fit": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 80,
         "1": 481,
-        "2": 1084,
+        "2": 1085,
         "3": 1029,
         "4": 505,
         "5": 76
       },
       "top10_hit_distribution": {
         "0": 708,
-        "1": 1375,
+        "1": 1376,
         "2": 861,
         "3": 271,
         "4": 38,
@@ -220,26 +220,26 @@
       },
       "top5_hit_distribution": {
         "0": 1600,
-        "1": 1325,
+        "1": 1326,
         "2": 303,
         "3": 26,
         "4": 1,
         "5": 0
       },
       "top20_all5": 76,
-      "top20_rate": 0.023348694316436252,
+      "top20_rate": 0.02334152334152334,
       "top10_all5": 2,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.02631578947368421,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 581,
-      "mean_top20_hits": 2.4995391705069125,
-      "mean_top10_hits": 1.2509984639016898,
-      "mean_top5_hits": 0.6184331797235023,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.5477345937319001,
+      "mean_top20_hits": 2.499385749385749,
+      "mean_top10_hits": 1.250921375921376,
+      "mean_top5_hits": 0.6185503685503686,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.5488105284033726,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -327,18 +327,18 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 13,
             "1": 95,
-            "2": 199,
+            "2": 200,
             "3": 222,
             "4": 105,
             "5": 17
           },
           "top10_hit_distribution": {
             "0": 138,
-            "1": 267,
+            "1": 268,
             "2": 184,
             "3": 53,
             "4": 8,
@@ -346,35 +346,35 @@
           },
           "top5_hit_distribution": {
             "0": 301,
-            "1": 287,
+            "1": 288,
             "2": 57,
             "3": 5,
             "4": 1,
             "5": 0
           },
           "top20_all5": 17,
-          "top20_rate": 0.026113671274961597,
+          "top20_rate": 0.02607361963190184,
           "top10_all5": 1,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.058823529411764705,
           "top5_given_top10_all5": 0.0,
           "top20_4plus": 122,
-          "mean_top20_hits": 2.5560675883256527,
-          "mean_top10_hits": 1.2764976958525345,
-          "mean_top5_hits": 0.6451612903225806,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.36796581697140107,
+          "mean_top20_hits": 2.5552147239263805,
+          "mean_top10_hits": 1.2760736196319018,
+          "mean_top5_hits": 0.6457055214723927,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.37029902394243364,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "CHAIN::freq_20>momentum_10_50>arith_3": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 81,
-        "1": 444,
+        "1": 445,
         "2": 1056,
         "3": 1125,
         "4": 484,
@@ -382,7 +382,7 @@
       },
       "top10_hit_distribution": {
         "0": 664,
-        "1": 1415,
+        "1": 1416,
         "2": 886,
         "3": 258,
         "4": 30,
@@ -390,26 +390,26 @@
       },
       "top5_hit_distribution": {
         "0": 1628,
-        "1": 1296,
+        "1": 1297,
         "2": 299,
         "3": 32,
         "4": 0,
         "5": 0
       },
       "top20_all5": 65,
-      "top20_rate": 0.019969278033794162,
+      "top20_rate": 0.01996314496314496,
       "top10_all5": 2,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.03076923076923077,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 549,
-      "mean_top20_hits": 2.5167434715821813,
-      "mean_top10_hits": 1.2568356374807987,
-      "mean_top5_hits": 0.6113671274961597,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.9235431598256721,
+      "mean_top20_hits": 2.5162776412776413,
+      "mean_top10_hits": 1.2567567567567568,
+      "mean_top5_hits": 0.6114864864864865,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.9239225031390332,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -497,10 +497,10 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 16,
-            "1": 101,
+            "1": 102,
             "2": 211,
             "3": 218,
             "4": 96,
@@ -508,7 +508,7 @@
           },
           "top10_hit_distribution": {
             "0": 147,
-            "1": 276,
+            "1": 277,
             "2": 170,
             "3": 49,
             "4": 8,
@@ -516,35 +516,35 @@
           },
           "top5_hit_distribution": {
             "0": 345,
-            "1": 251,
+            "1": 252,
             "2": 50,
             "3": 5,
             "4": 0,
             "5": 0
           },
           "top20_all5": 9,
-          "top20_rate": 0.013824884792626729,
+          "top20_rate": 0.013803680981595092,
           "top10_all5": 1,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.1111111111111111,
           "top5_given_top10_all5": 0.0,
           "top20_4plus": 105,
-          "mean_top20_hits": 2.466973886328725,
-          "mean_top10_hits": 1.228878648233487,
-          "mean_top5_hits": 0.5622119815668203,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.9700702939117544,
+          "mean_top20_hits": 2.464723926380368,
+          "mean_top10_hits": 1.228527607361963,
+          "mean_top5_hits": 0.5628834355828221,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.9704468302153139,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "CHAIN::freq_20>pair_affinity_50>complement_1": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 93,
-        "1": 460,
+        "1": 461,
         "2": 1062,
         "3": 1072,
         "4": 500,
@@ -552,7 +552,7 @@
       },
       "top10_hit_distribution": {
         "0": 694,
-        "1": 1358,
+        "1": 1359,
         "2": 922,
         "3": 251,
         "4": 28,
@@ -560,26 +560,26 @@
       },
       "top5_hit_distribution": {
         "0": 1632,
-        "1": 1270,
+        "1": 1271,
         "2": 323,
         "3": 30,
         "4": 0,
         "5": 0
       },
       "top20_all5": 68,
-      "top20_rate": 0.020890937019969278,
+      "top20_rate": 0.020884520884520884,
       "top10_all5": 2,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.029411764705882353,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 568,
-      "mean_top20_hits": 2.500768049155146,
-      "mean_top10_hits": 1.2525345622119817,
-      "mean_top5_hits": 0.6162826420890937,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.8566783976261804,
+      "mean_top20_hits": 2.5003071253071254,
+      "mean_top10_hits": 1.2524570024570025,
+      "mean_top5_hits": 0.6164004914004914,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.8572803693844084,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -667,10 +667,10 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 21,
-            "1": 104,
+            "1": 105,
             "2": 212,
             "3": 204,
             "4": 96,
@@ -678,7 +678,7 @@
           },
           "top10_hit_distribution": {
             "0": 158,
-            "1": 248,
+            "1": 249,
             "2": 187,
             "3": 50,
             "4": 8,
@@ -686,36 +686,36 @@
           },
           "top5_hit_distribution": {
             "0": 332,
-            "1": 252,
+            "1": 253,
             "2": 60,
             "3": 7,
             "4": 0,
             "5": 0
           },
           "top20_all5": 14,
-          "top20_rate": 0.021505376344086023,
+          "top20_rate": 0.02147239263803681,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 110,
-          "mean_top20_hits": 2.4485407066052227,
-          "mean_top10_hits": 1.2350230414746544,
-          "mean_top5_hits": 0.6036866359447005,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.6709710021003316,
+          "mean_top20_hits": 2.446319018404908,
+          "mean_top10_hits": 1.2346625766871167,
+          "mean_top5_hits": 0.6042944785276073,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.6731295989763808,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "CHAIN::freq_50>return_fit>position_global": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 79,
         "1": 473,
-        "2": 1069,
+        "2": 1070,
         "3": 1049,
         "4": 517,
         "5": 68
@@ -723,7 +723,7 @@
       "top10_hit_distribution": {
         "0": 726,
         "1": 1326,
-        "2": 912,
+        "2": 913,
         "3": 250,
         "4": 39,
         "5": 2
@@ -731,25 +731,25 @@
       "top5_hit_distribution": {
         "0": 1637,
         "1": 1267,
-        "2": 322,
+        "2": 323,
         "3": 26,
         "4": 3,
         "5": 0
       },
       "top20_all5": 68,
-      "top20_rate": 0.020890937019969278,
+      "top20_rate": 0.020884520884520884,
       "top10_all5": 2,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.029411764705882353,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 585,
-      "mean_top20_hits": 2.5087557603686634,
-      "mean_top10_hits": 1.2491551459293395,
-      "mean_top5_hits": 0.6147465437788019,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.8566783976261804,
+      "mean_top20_hits": 2.5085995085995085,
+      "mean_top10_hits": 1.2493857493857494,
+      "mean_top5_hits": 0.6151719901719902,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.8572803693844084,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -837,11 +837,11 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 14,
             "1": 99,
-            "2": 188,
+            "2": 189,
             "3": 224,
             "4": 115,
             "5": 11
@@ -849,7 +849,7 @@
           "top10_hit_distribution": {
             "0": 138,
             "1": 256,
-            "2": 201,
+            "2": 202,
             "3": 47,
             "4": 9,
             "5": 0
@@ -857,34 +857,34 @@
           "top5_hit_distribution": {
             "0": 318,
             "1": 271,
-            "2": 57,
+            "2": 58,
             "3": 5,
             "4": 0,
             "5": 0
           },
           "top20_all5": 11,
-          "top20_rate": 0.016897081413210446,
+          "top20_rate": 0.01687116564417178,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 126,
-          "mean_top20_hits": 2.552995391705069,
-          "mean_top10_hits": 1.282642089093702,
-          "mean_top5_hits": 0.6144393241167435,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.8998388157162415,
+          "mean_top20_hits": 2.5521472392638036,
+          "mean_top10_hits": 1.2837423312883436,
+          "mean_top5_hits": 0.6165644171779141,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.900844464179431,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "CHAIN::prev_1>transition_position>gap_age": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 72,
-        "1": 502,
+        "1": 503,
         "2": 1052,
         "3": 1059,
         "4": 480,
@@ -892,14 +892,14 @@
       },
       "top10_hit_distribution": {
         "0": 693,
-        "1": 1343,
+        "1": 1344,
         "2": 911,
         "3": 278,
         "4": 27,
         "5": 3
       },
       "top5_hit_distribution": {
-        "0": 1599,
+        "0": 1600,
         "1": 1329,
         "2": 300,
         "3": 27,
@@ -907,19 +907,19 @@
         "5": 0
       },
       "top20_all5": 90,
-      "top20_rate": 0.027649769585253458,
+      "top20_rate": 0.02764127764127764,
       "top10_all5": 3,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.03333333333333333,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 570,
-      "mean_top20_hits": 2.5047619047619047,
-      "mean_top10_hits": 1.2663594470046082,
-      "mean_top5_hits": 0.6175115207373272,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.07213925510988982,
+      "mean_top20_hits": 2.5042997542997543,
+      "mean_top10_hits": 1.2662776412776413,
+      "mean_top5_hits": 0.6173218673218673,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.07252490162667032,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -1007,10 +1007,10 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 16,
-            "1": 96,
+            "1": 97,
             "2": 216,
             "3": 209,
             "4": 94,
@@ -1018,14 +1018,14 @@
           },
           "top10_hit_distribution": {
             "0": 141,
-            "1": 263,
+            "1": 264,
             "2": 178,
             "3": 64,
             "4": 4,
             "5": 1
           },
           "top5_hit_distribution": {
-            "0": 327,
+            "0": 328,
             "1": 259,
             "2": 60,
             "3": 5,
@@ -1033,36 +1033,36 @@
             "5": 0
           },
           "top20_all5": 20,
-          "top20_rate": 0.030721966205837174,
+          "top20_rate": 0.03067484662576687,
           "top10_all5": 1,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.05,
           "top5_given_top10_all5": 0.0,
           "top20_4plus": 114,
-          "mean_top20_hits": 2.5053763440860215,
-          "mean_top10_hits": 1.2780337941628264,
-          "mean_top5_hits": 0.6052227342549923,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.14186288742215541,
+          "mean_top20_hits": 2.503067484662577,
+          "mean_top10_hits": 1.2776073619631902,
+          "mean_top5_hits": 0.6042944785276073,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.14329986073596238,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "PAIR::arith_3>gap_age": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 80,
         "1": 467,
-        "2": 1066,
+        "2": 1067,
         "3": 1073,
         "4": 496,
         "5": 73
       },
       "top10_hit_distribution": {
         "0": 720,
-        "1": 1335,
+        "1": 1336,
         "2": 916,
         "3": 256,
         "4": 26,
@@ -1070,26 +1070,26 @@
       },
       "top5_hit_distribution": {
         "0": 1597,
-        "1": 1274,
+        "1": 1275,
         "2": 356,
         "3": 28,
         "4": 0,
         "5": 0
       },
       "top20_all5": 73,
-      "top20_rate": 0.022427035330261136,
+      "top20_rate": 0.02242014742014742,
       "top10_all5": 2,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.0273972602739726,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 569,
-      "mean_top20_hits": 2.509062980030722,
-      "mean_top10_hits": 1.243932411674347,
-      "mean_top5_hits": 0.6359447004608295,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.6810156133542442,
+      "mean_top20_hits": 2.508906633906634,
+      "mean_top10_hits": 1.2438574938574938,
+      "mean_top5_hits": 0.6360565110565111,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.6819785495043023,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -1177,18 +1177,18 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 18,
             "1": 97,
-            "2": 221,
+            "2": 222,
             "3": 205,
             "4": 95,
             "5": 15
           },
           "top10_hit_distribution": {
             "0": 143,
-            "1": 274,
+            "1": 275,
             "2": 179,
             "3": 50,
             "4": 4,
@@ -1196,42 +1196,42 @@
           },
           "top5_hit_distribution": {
             "0": 318,
-            "1": 258,
+            "1": 259,
             "2": 70,
             "3": 5,
             "4": 0,
             "5": 0
           },
           "top20_all5": 15,
-          "top20_rate": 0.02304147465437788,
+          "top20_rate": 0.023006134969325152,
           "top10_all5": 1,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.06666666666666667,
           "top5_given_top10_all5": 0.0,
           "top20_4plus": 110,
-          "mean_top20_hits": 2.471582181259601,
-          "mean_top10_hits": 1.2334869431643625,
-          "mean_top5_hits": 0.6344086021505376,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.5702269244167956,
+          "mean_top20_hits": 2.4708588957055215,
+          "mean_top10_hits": 1.2331288343558282,
+          "mean_top5_hits": 0.6349693251533742,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.5726006587489086,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "PAIR::decay_30>return_fit": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 87,
-        "1": 452,
+        "1": 453,
         "2": 1071,
         "3": 1091,
         "4": 490,
         "5": 64
       },
       "top10_hit_distribution": {
-        "0": 686,
+        "0": 687,
         "1": 1353,
         "2": 928,
         "3": 260,
@@ -1239,7 +1239,7 @@
         "5": 0
       },
       "top5_hit_distribution": {
-        "0": 1614,
+        "0": 1615,
         "1": 1316,
         "2": 298,
         "3": 27,
@@ -1247,19 +1247,19 @@
         "5": 0
       },
       "top20_all5": 64,
-      "top20_rate": 0.01966205837173579,
+      "top20_rate": 0.019656019656019656,
       "top10_all5": 0,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.0,
       "top5_given_top10_all5": null,
       "top20_4plus": 554,
-      "mean_top20_hits": 2.5029185867895545,
-      "mean_top10_hits": 1.2599078341013825,
-      "mean_top5_hits": 0.6122887864823349,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.9396429363309472,
+      "mean_top20_hits": 2.5024570024570023,
+      "mean_top10_hits": 1.2595208845208845,
+      "mean_top5_hits": 0.6121007371007371,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.9399581329864246,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -1347,17 +1347,17 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 18,
-            "1": 90,
+            "1": 91,
             "2": 210,
             "3": 219,
             "4": 102,
             "5": 12
           },
           "top10_hit_distribution": {
-            "0": 146,
+            "0": 147,
             "1": 253,
             "2": 186,
             "3": 57,
@@ -1365,7 +1365,7 @@
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 302,
+            "0": 303,
             "1": 273,
             "2": 70,
             "3": 6,
@@ -1373,27 +1373,27 @@
             "5": 0
           },
           "top20_all5": 12,
-          "top20_rate": 0.018433179723502304,
+          "top20_rate": 0.018404907975460124,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 114,
-          "mean_top20_hits": 2.511520737327189,
-          "mean_top10_hits": 1.2780337941628264,
-          "mean_top5_hits": 0.6620583717357911,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.8398228392366024,
+          "mean_top20_hits": 2.5092024539877302,
+          "mean_top10_hits": 1.2760736196319018,
+          "mean_top5_hits": 0.661042944785276,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.8412369370885127,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "PAIR::decay_60>position_global": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
-        "0": 79,
+        "0": 80,
         "1": 477,
         "2": 1058,
         "3": 1065,
@@ -1401,7 +1401,7 @@
         "5": 85
       },
       "top10_hit_distribution": {
-        "0": 719,
+        "0": 720,
         "1": 1342,
         "2": 896,
         "3": 266,
@@ -1409,7 +1409,7 @@
         "5": 1
       },
       "top5_hit_distribution": {
-        "0": 1658,
+        "0": 1659,
         "1": 1236,
         "2": 327,
         "3": 34,
@@ -1417,19 +1417,19 @@
         "5": 0
       },
       "top20_all5": 85,
-      "top20_rate": 0.026113671274961597,
+      "top20_rate": 0.026105651105651106,
       "top10_all5": 1,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.011764705882352941,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 576,
-      "mean_top20_hits": 2.512135176651306,
-      "mean_top10_hits": 1.2476190476190476,
-      "mean_top5_hits": 0.6119815668202765,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.1825397349369625,
+      "mean_top20_hits": 2.5113636363636362,
+      "mean_top10_hits": 1.2472358722358723,
+      "mean_top5_hits": 0.6117936117936118,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.18327433019757872,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -1517,9 +1517,9 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
-            "0": 20,
+            "0": 21,
             "1": 90,
             "2": 209,
             "3": 212,
@@ -1527,7 +1527,7 @@
             "5": 16
           },
           "top10_hit_distribution": {
-            "0": 145,
+            "0": 146,
             "1": 261,
             "2": 178,
             "3": 61,
@@ -1535,7 +1535,7 @@
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 329,
+            "0": 330,
             "1": 240,
             "2": 73,
             "3": 9,
@@ -1543,35 +1543,35 @@
             "5": 0
           },
           "top20_all5": 16,
-          "top20_rate": 0.02457757296466974,
+          "top20_rate": 0.024539877300613498,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 120,
-          "mean_top20_hits": 2.5192012288786483,
-          "mean_top10_hits": 1.2657450076804915,
-          "mean_top5_hits": 0.6344086021505376,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.46698986577141943,
+          "mean_top20_hits": 2.5153374233128836,
+          "mean_top10_hits": 1.2638036809815951,
+          "mean_top5_hits": 0.6334355828220859,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.4694223397796952,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "PAIR::freq_20>arith_3": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 81,
         "1": 483,
-        "2": 1039,
+        "2": 1040,
         "3": 1085,
         "4": 486,
         "5": 81
       },
       "top10_hit_distribution": {
-        "0": 727,
+        "0": 728,
         "1": 1335,
         "2": 914,
         "3": 251,
@@ -1579,7 +1579,7 @@
         "5": 1
       },
       "top5_hit_distribution": {
-        "0": 1633,
+        "0": 1634,
         "1": 1258,
         "2": 340,
         "3": 23,
@@ -1587,19 +1587,19 @@
         "5": 0
       },
       "top20_all5": 81,
-      "top20_rate": 0.02488479262672811,
+      "top20_rate": 0.024877149877149878,
       "top10_all5": 1,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.012345679012345678,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 567,
-      "mean_top20_hits": 2.5084485407066053,
-      "mean_top10_hits": 1.2377880184331798,
-      "mean_top5_hits": 0.6178187403993856,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.3247306958034563,
+      "mean_top20_hits": 2.508292383292383,
+      "mean_top10_hits": 1.2374078624078624,
+      "mean_top5_hits": 0.6176289926289926,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.32571988365320803,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -1687,17 +1687,17 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 18,
             "1": 91,
-            "2": 235,
+            "2": 236,
             "3": 193,
             "4": 95,
             "5": 19
           },
           "top10_hit_distribution": {
-            "0": 151,
+            "0": 152,
             "1": 273,
             "2": 183,
             "3": 34,
@@ -1705,7 +1705,7 @@
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 330,
+            "0": 331,
             "1": 246,
             "2": 70,
             "3": 5,
@@ -1713,36 +1713,36 @@
             "5": 0
           },
           "top20_all5": 19,
-          "top20_rate": 0.029185867895545316,
+          "top20_rate": 0.029141104294478526,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 114,
-          "mean_top20_hits": 2.4807987711213517,
-          "mean_top10_hits": 1.1996927803379416,
-          "mean_top5_hits": 0.6159754224270353,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.2028497254169656,
+          "mean_top20_hits": 2.4800613496932513,
+          "mean_top10_hits": 1.1978527607361964,
+          "mean_top5_hits": 0.6150306748466258,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.20463716211355165,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "PAIR::freq_20>momentum_10_50": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 70,
         "1": 468,
-        "2": 1069,
+        "2": 1070,
         "3": 1085,
         "4": 473,
         "5": 90
       },
       "top10_hit_distribution": {
         "0": 705,
-        "1": 1330,
+        "1": 1331,
         "2": 960,
         "3": 230,
         "4": 27,
@@ -1750,26 +1750,26 @@
       },
       "top5_hit_distribution": {
         "0": 1650,
-        "1": 1248,
+        "1": 1249,
         "2": 328,
         "3": 27,
         "4": 2,
         "5": 0
       },
       "top20_all5": 90,
-      "top20_rate": 0.027649769585253458,
+      "top20_rate": 0.02764127764127764,
       "top10_all5": 3,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.03333333333333333,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 563,
-      "mean_top20_hits": 2.520122887864823,
-      "mean_top10_hits": 1.2482334869431644,
-      "mean_top5_hits": 0.6122887864823349,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.07213925510988982,
+      "mean_top20_hits": 2.5199631449631448,
+      "mean_top10_hits": 1.2481572481572483,
+      "mean_top5_hits": 0.6124078624078624,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.07252490162667032,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -1857,18 +1857,18 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 15,
             "1": 99,
-            "2": 238,
+            "2": 239,
             "3": 189,
             "4": 89,
             "5": 21
           },
           "top10_hit_distribution": {
             "0": 136,
-            "1": 280,
+            "1": 281,
             "2": 191,
             "3": 38,
             "4": 4,
@@ -1876,42 +1876,42 @@
           },
           "top5_hit_distribution": {
             "0": 331,
-            "1": 251,
+            "1": 252,
             "2": 61,
             "3": 8,
             "4": 0,
             "5": 0
           },
           "top20_all5": 21,
-          "top20_rate": 0.03225806451612903,
+          "top20_rate": 0.032208588957055216,
           "top10_all5": 2,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.09523809523809523,
           "top5_given_top10_all5": 0.0,
           "top20_4plus": 110,
-          "mean_top20_hits": 2.4623655913978495,
-          "mean_top10_hits": 1.2319508448540706,
-          "mean_top5_hits": 0.6098310291858678,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.09535880030957626,
+          "mean_top20_hits": 2.4616564417177913,
+          "mean_top10_hits": 1.23159509202454,
+          "mean_top5_hits": 0.6104294478527608,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.09645453070585318,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "PAIR::freq_20>position_global": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 80,
         "1": 476,
-        "2": 1049,
+        "2": 1050,
         "3": 1103,
         "4": 460,
         "5": 87
       },
       "top10_hit_distribution": {
-        "0": 702,
+        "0": 703,
         "1": 1321,
         "2": 940,
         "3": 255,
@@ -1919,7 +1919,7 @@
         "5": 1
       },
       "top5_hit_distribution": {
-        "0": 1656,
+        "0": 1657,
         "1": 1250,
         "2": 319,
         "3": 28,
@@ -1927,19 +1927,19 @@
         "5": 0
       },
       "top20_all5": 87,
-      "top20_rate": 0.026728110599078342,
+      "top20_rate": 0.02671990171990172,
       "top10_all5": 1,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.011494252873563218,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 547,
-      "mean_top20_hits": 2.5062980030721964,
-      "mean_top10_hits": 1.2642089093701996,
-      "mean_top5_hits": 0.6082949308755761,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.1295099864391729,
+      "mean_top20_hits": 2.506142506142506,
+      "mean_top10_hits": 1.2638206388206388,
+      "mean_top5_hits": 0.6081081081081081,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.1300981824804199,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -2027,17 +2027,17 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 16,
             "1": 103,
-            "2": 225,
+            "2": 226,
             "3": 213,
             "4": 80,
             "5": 14
           },
           "top10_hit_distribution": {
-            "0": 132,
+            "0": 133,
             "1": 275,
             "2": 183,
             "3": 54,
@@ -2045,7 +2045,7 @@
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 326,
+            "0": 327,
             "1": 264,
             "2": 52,
             "3": 9,
@@ -2053,43 +2053,43 @@
             "5": 0
           },
           "top20_all5": 14,
-          "top20_rate": 0.021505376344086023,
+          "top20_rate": 0.02147239263803681,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 94,
-          "mean_top20_hits": 2.4301075268817205,
-          "mean_top10_hits": 1.2764976958525345,
-          "mean_top5_hits": 0.6067588325652842,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.6709710021003316,
+          "mean_top20_hits": 2.4294478527607364,
+          "mean_top10_hits": 1.2745398773006136,
+          "mean_top5_hits": 0.6058282208588958,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.6731295989763808,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "PAIR::freq_20>return_fit": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 80,
         "1": 458,
-        "2": 1046,
+        "2": 1047,
         "3": 1124,
         "4": 469,
         "5": 78
       },
       "top10_hit_distribution": {
         "0": 690,
-        "1": 1369,
+        "1": 1370,
         "2": 908,
         "3": 258,
         "4": 29,
         "5": 1
       },
       "top5_hit_distribution": {
-        "0": 1607,
+        "0": 1608,
         "1": 1307,
         "2": 316,
         "3": 24,
@@ -2097,19 +2097,19 @@
         "5": 0
       },
       "top20_all5": 78,
-      "top20_rate": 0.023963133640552997,
+      "top20_rate": 0.023955773955773956,
       "top10_all5": 1,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.01282051282051282,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 547,
-      "mean_top20_hits": 2.5155145929339477,
-      "mean_top10_hits": 1.2534562211981566,
-      "mean_top5_hits": 0.6190476190476191,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.45569612296061196,
+      "mean_top20_hits": 2.5153562653562656,
+      "mean_top10_hits": 1.2533783783783783,
+      "mean_top5_hits": 0.6188574938574939,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.4567783916169132,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -2197,25 +2197,25 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 16,
             "1": 92,
-            "2": 222,
+            "2": 223,
             "3": 219,
             "4": 89,
             "5": 13
           },
           "top10_hit_distribution": {
             "0": 139,
-            "1": 283,
+            "1": 284,
             "2": 174,
             "3": 48,
             "4": 6,
             "5": 1
           },
           "top5_hit_distribution": {
-            "0": 311,
+            "0": 312,
             "1": 265,
             "2": 68,
             "3": 6,
@@ -2223,35 +2223,35 @@
             "5": 0
           },
           "top20_all5": 13,
-          "top20_rate": 0.019969278033794162,
+          "top20_rate": 0.019938650306748466,
           "top10_all5": 1,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.07692307692307693,
           "top5_given_top10_all5": 0.0,
           "top20_4plus": 102,
-          "mean_top20_hits": 2.47926267281106,
-          "mean_top10_hits": 1.2350230414746544,
-          "mean_top5_hits": 0.6497695852534562,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.7625843930456309,
+          "mean_top20_hits": 2.478527607361963,
+          "mean_top10_hits": 1.2346625766871167,
+          "mean_top5_hits": 0.6487730061349694,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.7644042871346759,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "PAIR::freq_50>gap_age": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 88,
         "1": 468,
         "2": 1071,
-        "3": 1065,
+        "3": 1066,
         "4": 496,
         "5": 67
       },
       "top10_hit_distribution": {
-        "0": 682,
+        "0": 683,
         "1": 1380,
         "2": 898,
         "3": 264,
@@ -2259,7 +2259,7 @@
         "5": 2
       },
       "top5_hit_distribution": {
-        "0": 1615,
+        "0": 1616,
         "1": 1268,
         "2": 346,
         "3": 26,
@@ -2267,19 +2267,19 @@
         "5": 0
       },
       "top20_all5": 67,
-      "top20_rate": 0.020583717357910907,
+      "top20_rate": 0.020577395577395578,
       "top10_all5": 2,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.029850746268656716,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 563,
-      "mean_top20_hits": 2.495852534562212,
-      "mean_top10_hits": 1.2577572964669739,
-      "mean_top5_hits": 0.6261136712749616,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.882226787247428,
+      "mean_top20_hits": 2.496007371007371,
+      "mean_top10_hits": 1.2573710073710074,
+      "mean_top5_hits": 0.6259213759213759,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.8827509045245756,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -2367,17 +2367,17 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 12,
             "1": 105,
             "2": 200,
-            "3": 215,
+            "3": 216,
             "4": 107,
             "5": 12
           },
           "top10_hit_distribution": {
-            "0": 123,
+            "0": 124,
             "1": 280,
             "2": 185,
             "3": 59,
@@ -2385,7 +2385,7 @@
             "5": 1
           },
           "top5_hit_distribution": {
-            "0": 323,
+            "0": 324,
             "1": 249,
             "2": 74,
             "3": 5,
@@ -2393,35 +2393,35 @@
             "5": 0
           },
           "top20_all5": 12,
-          "top20_rate": 0.018433179723502304,
+          "top20_rate": 0.018404907975460124,
           "top10_all5": 1,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.08333333333333333,
           "top5_given_top10_all5": 0.0,
           "top20_4plus": 119,
-          "mean_top20_hits": 2.5161290322580645,
-          "mean_top10_hits": 1.2964669738863288,
-          "mean_top5_hits": 0.6328725038402457,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.8398228392366024,
+          "mean_top20_hits": 2.516871165644172,
+          "mean_top10_hits": 1.294478527607362,
+          "mean_top5_hits": 0.6319018404907976,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.8412369370885127,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "PAIR::freq_50>momentum_20_100": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 87,
         "1": 459,
-        "2": 1065,
+        "2": 1066,
         "3": 1065,
         "4": 509,
         "5": 70
       },
       "top10_hit_distribution": {
-        "0": 675,
+        "0": 676,
         "1": 1366,
         "2": 919,
         "3": 265,
@@ -2429,7 +2429,7 @@
         "5": 1
       },
       "top5_hit_distribution": {
-        "0": 1630,
+        "0": 1631,
         "1": 1278,
         "2": 312,
         "3": 34,
@@ -2437,19 +2437,19 @@
         "5": 0
       },
       "top20_all5": 70,
-      "top20_rate": 0.021505376344086023,
+      "top20_rate": 0.0214987714987715,
       "top10_all5": 1,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.014285714285714285,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 579,
-      "mean_top20_hits": 2.509984639016897,
-      "mean_top10_hits": 1.2657450076804915,
-      "mean_top5_hits": 0.6168970814132104,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.7955617506075582,
+      "mean_top20_hits": 2.5098280098280097,
+      "mean_top10_hits": 1.2653562653562653,
+      "mean_top5_hits": 0.6167076167076168,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.7963207725608572,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -2537,17 +2537,17 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 14,
             "1": 102,
-            "2": 218,
+            "2": 219,
             "3": 206,
             "4": 94,
             "5": 17
           },
           "top10_hit_distribution": {
-            "0": 134,
+            "0": 135,
             "1": 290,
             "2": 163,
             "3": 54,
@@ -2555,7 +2555,7 @@
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 328,
+            "0": 329,
             "1": 262,
             "2": 52,
             "3": 9,
@@ -2563,28 +2563,28 @@
             "5": 0
           },
           "top20_all5": 17,
-          "top20_rate": 0.026113671274961597,
+          "top20_rate": 0.02607361963190184,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 111,
-          "mean_top20_hits": 2.4838709677419355,
-          "mean_top10_hits": 1.2565284178187404,
-          "mean_top5_hits": 0.6036866359447005,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.36796581697140107,
+          "mean_top20_hits": 2.483128834355828,
+          "mean_top10_hits": 1.2546012269938651,
+          "mean_top5_hits": 0.602760736196319,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.37029902394243364,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "PAIR::prev_3>arith_3": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 75,
-        "1": 451,
+        "1": 452,
         "2": 1078,
         "3": 1080,
         "4": 497,
@@ -2592,14 +2592,14 @@
       },
       "top10_hit_distribution": {
         "0": 701,
-        "1": 1320,
+        "1": 1321,
         "2": 938,
         "3": 259,
         "4": 36,
         "5": 1
       },
       "top5_hit_distribution": {
-        "0": 1613,
+        "0": 1614,
         "1": 1290,
         "2": 323,
         "3": 28,
@@ -2607,19 +2607,19 @@
         "5": 0
       },
       "top20_all5": 74,
-      "top20_rate": 0.02273425499231951,
+      "top20_rate": 0.022727272727272728,
       "top10_all5": 1,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.013513513513513514,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 571,
-      "mean_top20_hits": 2.52073732718894,
-      "mean_top10_hits": 1.2663594470046082,
-      "mean_top5_hits": 0.6218125960061444,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.6380157963285887,
+      "mean_top20_hits": 2.52027027027027,
+      "mean_top10_hits": 1.2662776412776413,
+      "mean_top5_hits": 0.6216216216216216,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.6390289590305106,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -2707,10 +2707,10 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 11,
-            "1": 88,
+            "1": 89,
             "2": 238,
             "3": 192,
             "4": 107,
@@ -2718,14 +2718,14 @@
           },
           "top10_hit_distribution": {
             "0": 145,
-            "1": 274,
+            "1": 275,
             "2": 178,
             "3": 48,
             "4": 6,
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 323,
+            "0": 324,
             "1": 268,
             "2": 56,
             "3": 4,
@@ -2733,28 +2733,28 @@
             "5": 0
           },
           "top20_all5": 15,
-          "top20_rate": 0.02304147465437788,
+          "top20_rate": 0.023006134969325152,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 122,
-          "mean_top20_hits": 2.5238095238095237,
-          "mean_top10_hits": 1.2258064516129032,
-          "mean_top5_hits": 0.6021505376344086,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.5702269244167956,
+          "mean_top20_hits": 2.521472392638037,
+          "mean_top10_hits": 1.2254601226993864,
+          "mean_top5_hits": 0.6012269938650306,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.5726006587489086,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "PAIR::prev_3>complement_1": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 69,
-        "1": 481,
+        "1": 482,
         "2": 1089,
         "3": 1064,
         "4": 477,
@@ -2762,14 +2762,14 @@
       },
       "top10_hit_distribution": {
         "0": 716,
-        "1": 1333,
+        "1": 1334,
         "2": 901,
         "3": 277,
         "4": 28,
         "5": 0
       },
       "top5_hit_distribution": {
-        "0": 1589,
+        "0": 1590,
         "1": 1295,
         "2": 341,
         "3": 30,
@@ -2777,19 +2777,19 @@
         "5": 0
       },
       "top20_all5": 75,
-      "top20_rate": 0.02304147465437788,
+      "top20_rate": 0.023034398034398034,
       "top10_all5": 0,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.0,
       "top5_given_top10_all5": null,
       "top20_4plus": 552,
-      "mean_top20_hits": 2.498924731182796,
-      "mean_top10_hits": 1.2528417818740398,
-      "mean_top5_hits": 0.6350230414746544,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.593398526994658,
+      "mean_top20_hits": 2.4984643734643734,
+      "mean_top10_hits": 1.2527641277641277,
+      "mean_top5_hits": 0.6348280098280098,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.5944498001459779,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -2877,10 +2877,10 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 12,
-            "1": 105,
+            "1": 106,
             "2": 222,
             "3": 196,
             "4": 104,
@@ -2888,14 +2888,14 @@
           },
           "top10_hit_distribution": {
             "0": 143,
-            "1": 288,
+            "1": 289,
             "2": 161,
             "3": 51,
             "4": 8,
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 328,
+            "0": 329,
             "1": 261,
             "2": 56,
             "3": 6,
@@ -2903,35 +2903,35 @@
             "5": 0
           },
           "top20_all5": 12,
-          "top20_rate": 0.018433179723502304,
+          "top20_rate": 0.018404907975460124,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 116,
-          "mean_top20_hits": 2.477726574500768,
-          "mean_top10_hits": 1.2211981566820276,
-          "mean_top5_hits": 0.6006144393241167,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.8398228392366024,
+          "mean_top20_hits": 2.4754601226993866,
+          "mean_top10_hits": 1.2208588957055215,
+          "mean_top5_hits": 0.5996932515337423,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.8412369370885127,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "PAIR::transition_position>momentum_10_50": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 68,
         "1": 481,
-        "2": 1107,
+        "2": 1108,
         "3": 1046,
         "4": 481,
         "5": 72
       },
       "top10_hit_distribution": {
-        "0": 683,
+        "0": 684,
         "1": 1373,
         "2": 928,
         "3": 236,
@@ -2939,7 +2939,7 @@
         "5": 2
       },
       "top5_hit_distribution": {
-        "0": 1599,
+        "0": 1600,
         "1": 1294,
         "2": 333,
         "3": 29,
@@ -2947,19 +2947,19 @@
         "5": 0
       },
       "top20_all5": 72,
-      "top20_rate": 0.022119815668202765,
+      "top20_rate": 0.022113022113022112,
       "top10_all5": 2,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.027777777777777776,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 553,
-      "mean_top20_hits": 2.4937019969278036,
-      "mean_top10_hits": 1.2531490015360982,
-      "mean_top5_hits": 0.6288786482334869,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.721883756428738,
+      "mean_top20_hits": 2.4935503685503684,
+      "mean_top10_hits": 1.2527641277641277,
+      "mean_top5_hits": 0.6286855036855037,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.7227861354797938,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -3047,17 +3047,17 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 12,
             "1": 105,
-            "2": 230,
+            "2": 231,
             "3": 197,
             "4": 88,
             "5": 19
           },
           "top10_hit_distribution": {
-            "0": 144,
+            "0": 145,
             "1": 287,
             "2": 167,
             "3": 50,
@@ -3065,7 +3065,7 @@
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 321,
+            "0": 322,
             "1": 269,
             "2": 57,
             "3": 4,
@@ -3073,43 +3073,43 @@
             "5": 0
           },
           "top20_all5": 19,
-          "top20_rate": 0.029185867895545316,
+          "top20_rate": 0.029141104294478526,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 107,
-          "mean_top20_hits": 2.4623655913978495,
-          "mean_top10_hits": 1.2027649769585254,
-          "mean_top5_hits": 0.6067588325652842,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.2028497254169656,
+          "mean_top20_hits": 2.4616564417177913,
+          "mean_top10_hits": 1.200920245398773,
+          "mean_top5_hits": 0.6058282208588958,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.20463716211355165,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "arith_1": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 76,
         "1": 464,
         "2": 1101,
-        "3": 1061,
+        "3": 1062,
         "4": 482,
         "5": 71
       },
       "top10_hit_distribution": {
         "0": 702,
-        "1": 1332,
+        "1": 1333,
         "2": 915,
         "3": 271,
         "4": 32,
         "5": 3
       },
       "top5_hit_distribution": {
-        "0": 1615,
+        "0": 1616,
         "1": 1269,
         "2": 338,
         "3": 33,
@@ -3117,19 +3117,19 @@
         "5": 0
       },
       "top20_all5": 71,
-      "top20_rate": 0.021812596006144394,
+      "top20_rate": 0.021805896805896806,
       "top10_all5": 3,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.04225352112676056,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 553,
-      "mean_top20_hits": 2.498310291858679,
-      "mean_top10_hits": 1.2651305683563747,
-      "mean_top5_hits": 0.6279569892473118,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.760181784977929,
+      "mean_top20_hits": 2.4984643734643734,
+      "mean_top10_hits": 1.2650491400491402,
+      "mean_top5_hits": 0.6277641277641277,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.7610154085617187,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -3217,25 +3217,25 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 20,
             "1": 103,
             "2": 203,
-            "3": 213,
+            "3": 214,
             "4": 106,
             "5": 6
           },
           "top10_hit_distribution": {
             "0": 141,
-            "1": 262,
+            "1": 263,
             "2": 188,
             "3": 57,
             "4": 3,
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 318,
+            "0": 319,
             "1": 265,
             "2": 67,
             "3": 1,
@@ -3243,28 +3243,28 @@
             "5": 0
           },
           "top20_all5": 6,
-          "top20_rate": 0.009216589861751152,
+          "top20_rate": 0.009202453987730062,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 112,
-          "mean_top20_hits": 2.4608294930875574,
-          "mean_top10_hits": 1.261136712749616,
-          "mean_top5_hits": 0.6175115207373272,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.9979777213146114,
+          "mean_top20_hits": 2.4616564417177913,
+          "mean_top10_hits": 1.2607361963190185,
+          "mean_top5_hits": 0.6165644171779141,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.9980112768567936,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "arith_3": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 82,
-        "1": 463,
+        "1": 464,
         "2": 1094,
         "3": 1062,
         "4": 482,
@@ -3272,7 +3272,7 @@
       },
       "top10_hit_distribution": {
         "0": 703,
-        "1": 1333,
+        "1": 1334,
         "2": 921,
         "3": 271,
         "4": 25,
@@ -3280,26 +3280,26 @@
       },
       "top5_hit_distribution": {
         "0": 1597,
-        "1": 1293,
+        "1": 1294,
         "2": 347,
         "3": 18,
         "4": 0,
         "5": 0
       },
       "top20_all5": 72,
-      "top20_rate": 0.022119815668202765,
+      "top20_rate": 0.022113022113022112,
       "top10_all5": 2,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.027777777777777776,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 554,
-      "mean_top20_hits": 2.49615975422427,
-      "mean_top10_hits": 1.2589861751152074,
-      "mean_top5_hits": 0.6270353302611367,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.721883756428738,
+      "mean_top20_hits": 2.4957002457002457,
+      "mean_top10_hits": 1.258906633906634,
+      "mean_top5_hits": 0.6271498771498771,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.7227861354797938,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -3387,10 +3387,10 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 19,
-            "1": 89,
+            "1": 90,
             "2": 217,
             "3": 212,
             "4": 102,
@@ -3398,7 +3398,7 @@
           },
           "top10_hit_distribution": {
             "0": 161,
-            "1": 253,
+            "1": 254,
             "2": 186,
             "3": 46,
             "4": 4,
@@ -3406,42 +3406,42 @@
           },
           "top5_hit_distribution": {
             "0": 330,
-            "1": 247,
+            "1": 248,
             "2": 72,
             "3": 2,
             "4": 0,
             "5": 0
           },
           "top20_all5": 12,
-          "top20_rate": 0.018433179723502304,
+          "top20_rate": 0.018404907975460124,
           "top10_all5": 1,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.08333333333333333,
           "top5_given_top10_all5": 0.0,
           "top20_4plus": 114,
-          "mean_top20_hits": 2.499231950844854,
-          "mean_top10_hits": 1.2043010752688172,
-          "mean_top5_hits": 0.6098310291858678,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.8398228392366024,
+          "mean_top20_hits": 2.496932515337423,
+          "mean_top10_hits": 1.2039877300613497,
+          "mean_top5_hits": 0.6104294478527608,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.8412369370885127,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "arith_5": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 80,
         "1": 467,
-        "2": 1079,
+        "2": 1080,
         "3": 1085,
         "4": 473,
         "5": 71
       },
       "top10_hit_distribution": {
-        "0": 677,
+        "0": 678,
         "1": 1367,
         "2": 914,
         "3": 266,
@@ -3449,7 +3449,7 @@
         "5": 0
       },
       "top5_hit_distribution": {
-        "0": 1586,
+        "0": 1587,
         "1": 1316,
         "2": 327,
         "3": 26,
@@ -3457,19 +3457,19 @@
         "5": 0
       },
       "top20_all5": 71,
-      "top20_rate": 0.021812596006144394,
+      "top20_rate": 0.021805896805896806,
       "top10_all5": 0,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.0,
       "top5_given_top10_all5": null,
       "top20_4plus": 544,
-      "mean_top20_hits": 2.496774193548387,
-      "mean_top10_hits": 1.2648233486943163,
-      "mean_top5_hits": 0.6291858678955453,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.760181784977929,
+      "mean_top20_hits": 2.4966216216216215,
+      "mean_top10_hits": 1.2644348894348894,
+      "mean_top5_hits": 0.628992628992629,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.7610154085617187,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -3557,17 +3557,17 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 18,
             "1": 112,
-            "2": 205,
+            "2": 206,
             "3": 205,
             "4": 99,
             "5": 12
           },
           "top10_hit_distribution": {
-            "0": 142,
+            "0": 143,
             "1": 287,
             "2": 159,
             "3": 57,
@@ -3575,7 +3575,7 @@
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 327,
+            "0": 328,
             "1": 254,
             "2": 65,
             "3": 5,
@@ -3583,28 +3583,28 @@
             "5": 0
           },
           "top20_all5": 12,
-          "top20_rate": 0.018433179723502304,
+          "top20_rate": 0.018404907975460124,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 111,
-          "mean_top20_hits": 2.447004608294931,
-          "mean_top10_hits": 1.228878648233487,
-          "mean_top5_hits": 0.6129032258064516,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.8398228392366024,
+          "mean_top20_hits": 2.446319018404908,
+          "mean_top10_hits": 1.2269938650306749,
+          "mean_top5_hits": 0.6119631901840491,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.8412369370885127,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "complement_1": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 78,
-        "1": 457,
+        "1": 458,
         "2": 1082,
         "3": 1061,
         "4": 496,
@@ -3612,14 +3612,14 @@
       },
       "top10_hit_distribution": {
         "0": 680,
-        "1": 1392,
+        "1": 1393,
         "2": 910,
         "3": 245,
         "4": 27,
         "5": 1
       },
       "top5_hit_distribution": {
-        "0": 1584,
+        "0": 1585,
         "1": 1327,
         "2": 321,
         "3": 21,
@@ -3627,19 +3627,19 @@
         "5": 0
       },
       "top20_all5": 81,
-      "top20_rate": 0.02488479262672811,
+      "top20_rate": 0.024877149877149878,
       "top10_all5": 1,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.012345679012345678,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 577,
-      "mean_top20_hits": 2.5170506912442394,
-      "mean_top10_hits": 1.2473118279569892,
-      "mean_top5_hits": 0.6267281105990783,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.3247306958034563,
+      "mean_top20_hits": 2.5165847665847667,
+      "mean_top10_hits": 1.2472358722358723,
+      "mean_top5_hits": 0.6265356265356266,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.32571988365320803,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -3727,10 +3727,10 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 19,
-            "1": 103,
+            "1": 104,
             "2": 209,
             "3": 218,
             "4": 77,
@@ -3738,14 +3738,14 @@
           },
           "top10_hit_distribution": {
             "0": 146,
-            "1": 277,
+            "1": 278,
             "2": 182,
             "3": 42,
             "4": 4,
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 331,
+            "0": 332,
             "1": 262,
             "2": 52,
             "3": 4,
@@ -3753,28 +3753,28 @@
             "5": 0
           },
           "top20_all5": 25,
-          "top20_rate": 0.03840245775729647,
+          "top20_rate": 0.03834355828220859,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 102,
-          "mean_top20_hits": 2.4700460829493087,
-          "mean_top10_hits": 1.2027649769585254,
-          "mean_top5_hits": 0.5929339477726574,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.013255487641979865,
-          "top20_5of5_p_bonferroni_family_42": 0.5567304809631544
+          "mean_top20_hits": 2.4677914110429446,
+          "mean_top10_hits": 1.2024539877300613,
+          "mean_top5_hits": 0.5920245398773006,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.013484244724852948,
+          "top20_5of5_p_bonferroni_family_42": 0.5663382784438238
         }
       }
     },
     "decay_10": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 80,
-        "1": 475,
+        "1": 476,
         "2": 1064,
         "3": 1077,
         "4": 488,
@@ -3782,14 +3782,14 @@
       },
       "top10_hit_distribution": {
         "0": 703,
-        "1": 1345,
+        "1": 1346,
         "2": 928,
         "3": 250,
         "4": 28,
         "5": 1
       },
       "top5_hit_distribution": {
-        "0": 1627,
+        "0": 1628,
         "1": 1252,
         "2": 348,
         "3": 27,
@@ -3797,19 +3797,19 @@
         "5": 0
       },
       "top20_all5": 71,
-      "top20_rate": 0.021812596006144394,
+      "top20_rate": 0.021805896805896806,
       "top10_all5": 1,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.014084507042253521,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 559,
-      "mean_top20_hits": 2.501075268817204,
-      "mean_top10_hits": 1.2497695852534563,
-      "mean_top5_hits": 0.6245775729646698,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.760181784977929,
+      "mean_top20_hits": 2.500614250614251,
+      "mean_top10_hits": 1.2496928746928746,
+      "mean_top5_hits": 0.6243857493857494,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.7610154085617187,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -3897,10 +3897,10 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 14,
-            "1": 97,
+            "1": 98,
             "2": 222,
             "3": 193,
             "4": 102,
@@ -3908,14 +3908,14 @@
           },
           "top10_hit_distribution": {
             "0": 138,
-            "1": 282,
+            "1": 283,
             "2": 177,
             "3": 47,
             "4": 6,
             "5": 1
           },
           "top5_hit_distribution": {
-            "0": 322,
+            "0": 323,
             "1": 253,
             "2": 71,
             "3": 5,
@@ -3923,35 +3923,35 @@
             "5": 0
           },
           "top20_all5": 23,
-          "top20_rate": 0.03533026113671275,
+          "top20_rate": 0.0352760736196319,
           "top10_all5": 1,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.043478260869565216,
           "top5_given_top10_all5": 0.0,
           "top20_4plus": 125,
-          "mean_top20_hits": 2.5238095238095237,
-          "mean_top10_hits": 1.2380952380952381,
-          "mean_top5_hits": 0.6298003072196621,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.03834028764594871,
+          "mean_top20_hits": 2.521472392638037,
+          "mean_top10_hits": 1.2377300613496933,
+          "mean_top5_hits": 0.6288343558282209,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.03888928150993064,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "decay_120": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 83,
         "1": 471,
-        "2": 1072,
+        "2": 1073,
         "3": 1079,
         "4": 473,
         "5": 77
       },
       "top10_hit_distribution": {
-        "0": 718,
+        "0": 719,
         "1": 1363,
         "2": 862,
         "3": 274,
@@ -3959,7 +3959,7 @@
         "5": 1
       },
       "top5_hit_distribution": {
-        "0": 1598,
+        "0": 1599,
         "1": 1275,
         "2": 338,
         "3": 43,
@@ -3967,19 +3967,19 @@
         "5": 0
       },
       "top20_all5": 77,
-      "top20_rate": 0.023655913978494623,
+      "top20_rate": 0.02364864864864865,
       "top10_all5": 1,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.012987012987012988,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 550,
-      "mean_top20_hits": 2.4973886328725037,
-      "mean_top10_hits": 1.247926267281106,
-      "mean_top5_hits": 0.6402457757296467,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.5016288779912725,
+      "mean_top20_hits": 2.4972358722358723,
+      "mean_top10_hits": 1.2475429975429975,
+      "mean_top5_hits": 0.64004914004914,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.5027152219518976,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -4067,17 +4067,17 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 21,
             "1": 102,
-            "2": 205,
+            "2": 206,
             "3": 204,
             "4": 109,
             "5": 10
           },
           "top10_hit_distribution": {
-            "0": 149,
+            "0": 150,
             "1": 261,
             "2": 170,
             "3": 63,
@@ -4085,7 +4085,7 @@
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 300,
+            "0": 301,
             "1": 259,
             "2": 79,
             "3": 13,
@@ -4093,35 +4093,35 @@
             "5": 0
           },
           "top20_all5": 10,
-          "top20_rate": 0.015360983102918587,
+          "top20_rate": 0.015337423312883436,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 119,
-          "mean_top20_hits": 2.4731182795698925,
-          "mean_top10_hits": 1.262672811059908,
-          "mean_top5_hits": 0.7004608294930875,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.9425197196098785,
+          "mean_top20_hits": 2.4723926380368098,
+          "mean_top10_hits": 1.2607361963190185,
+          "mean_top5_hits": 0.6993865030674846,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.9431688668907258,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "decay_30": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 90,
-        "1": 458,
+        "1": 459,
         "2": 1071,
         "3": 1076,
         "4": 493,
         "5": 67
       },
       "top10_hit_distribution": {
-        "0": 725,
+        "0": 726,
         "1": 1333,
         "2": 902,
         "3": 265,
@@ -4129,7 +4129,7 @@
         "5": 0
       },
       "top5_hit_distribution": {
-        "0": 1627,
+        "0": 1628,
         "1": 1260,
         "2": 336,
         "3": 32,
@@ -4137,19 +4137,19 @@
         "5": 0
       },
       "top20_all5": 67,
-      "top20_rate": 0.020583717357910907,
+      "top20_rate": 0.020577395577395578,
       "top10_all5": 0,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.0,
       "top5_given_top10_all5": null,
       "top20_4plus": 560,
-      "mean_top20_hits": 2.499231950844854,
-      "mean_top10_hits": 1.2448540706605222,
-      "mean_top5_hits": 0.6230414746543779,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.882226787247428,
+      "mean_top20_hits": 2.498771498771499,
+      "mean_top10_hits": 1.2444717444717446,
+      "mean_top5_hits": 0.6228501228501229,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.8827509045245756,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -4237,17 +4237,17 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 16,
-            "1": 101,
+            "1": 102,
             "2": 220,
             "3": 198,
             "4": 101,
             "5": 15
           },
           "top10_hit_distribution": {
-            "0": 145,
+            "0": 146,
             "1": 271,
             "2": 169,
             "3": 58,
@@ -4255,7 +4255,7 @@
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 313,
+            "0": 314,
             "1": 264,
             "2": 65,
             "3": 9,
@@ -4263,35 +4263,35 @@
             "5": 0
           },
           "top20_all5": 15,
-          "top20_rate": 0.02304147465437788,
+          "top20_rate": 0.023006134969325152,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 116,
-          "mean_top20_hits": 2.47926267281106,
-          "mean_top10_hits": 1.251920122887865,
-          "mean_top5_hits": 0.6466973886328725,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.5702269244167956,
+          "mean_top20_hits": 2.476993865030675,
+          "mean_top10_hits": 1.25,
+          "mean_top5_hits": 0.6457055214723927,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.5726006587489086,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "decay_60": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 71,
-        "1": 475,
+        "1": 476,
         "2": 1047,
         "3": 1126,
         "4": 454,
         "5": 82
       },
       "top10_hit_distribution": {
-        "0": 701,
+        "0": 702,
         "1": 1360,
         "2": 897,
         "3": 263,
@@ -4299,7 +4299,7 @@
         "5": 1
       },
       "top5_hit_distribution": {
-        "0": 1621,
+        "0": 1622,
         "1": 1256,
         "2": 347,
         "3": 30,
@@ -4307,19 +4307,19 @@
         "5": 0
       },
       "top20_all5": 82,
-      "top20_rate": 0.025192012288786484,
+      "top20_rate": 0.025184275184275184,
       "top10_all5": 1,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.012195121951219513,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 536,
-      "mean_top20_hits": 2.5109062980030723,
-      "mean_top10_hits": 1.2534562211981566,
-      "mean_top5_hits": 0.6279569892473118,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.28502134179760863,
+      "mean_top20_hits": 2.5104422604422605,
+      "mean_top10_hits": 1.253071253071253,
+      "mean_top5_hits": 0.6277641277641277,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.2859569745323274,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -4407,17 +4407,17 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 16,
-            "1": 102,
+            "1": 103,
             "2": 211,
             "3": 215,
             "4": 91,
             "5": 16
           },
           "top10_hit_distribution": {
-            "0": 135,
+            "0": 136,
             "1": 281,
             "2": 177,
             "3": 52,
@@ -4425,7 +4425,7 @@
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 301,
+            "0": 302,
             "1": 265,
             "2": 75,
             "3": 10,
@@ -4433,29 +4433,29 @@
             "5": 0
           },
           "top20_all5": 16,
-          "top20_rate": 0.02457757296466974,
+          "top20_rate": 0.024539877300613498,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 107,
-          "mean_top20_hits": 2.477726574500768,
-          "mean_top10_hits": 1.251920122887865,
-          "mean_top5_hits": 0.6835637480798771,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.46698986577141943,
+          "mean_top20_hits": 2.4754601226993866,
+          "mean_top10_hits": 1.25,
+          "mean_top5_hits": 0.6825153374233128,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.4694223397796952,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "freq_10": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 72,
         "1": 465,
-        "2": 1068,
+        "2": 1069,
         "3": 1088,
         "4": 486,
         "5": 76
@@ -4463,33 +4463,33 @@
       "top10_hit_distribution": {
         "0": 702,
         "1": 1340,
-        "2": 923,
+        "2": 924,
         "3": 258,
         "4": 30,
         "5": 2
       },
       "top5_hit_distribution": {
         "0": 1647,
-        "1": 1267,
+        "1": 1268,
         "2": 314,
         "3": 24,
         "4": 3,
         "5": 0
       },
       "top20_all5": 76,
-      "top20_rate": 0.023348694316436252,
+      "top20_rate": 0.02334152334152334,
       "top10_all5": 2,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.02631578947368421,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 562,
-      "mean_top20_hits": 2.5158218125960063,
-      "mean_top10_hits": 1.2565284178187404,
-      "mean_top5_hits": 0.6079877112135177,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.5477345937319001,
+      "mean_top20_hits": 2.5156633906633905,
+      "mean_top10_hits": 1.2567567567567568,
+      "mean_top5_hits": 0.6081081081081081,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.5488105284033726,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -4577,11 +4577,11 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 15,
             "1": 102,
-            "2": 215,
+            "2": 216,
             "3": 211,
             "4": 92,
             "5": 16
@@ -4589,42 +4589,42 @@
           "top10_hit_distribution": {
             "0": 141,
             "1": 290,
-            "2": 164,
+            "2": 165,
             "3": 50,
             "4": 4,
             "5": 2
           },
           "top5_hit_distribution": {
             "0": 337,
-            "1": 252,
+            "1": 253,
             "2": 53,
             "3": 7,
             "4": 2,
             "5": 0
           },
           "top20_all5": 16,
-          "top20_rate": 0.02457757296466974,
+          "top20_rate": 0.024539877300613498,
           "top10_all5": 2,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.125,
           "top5_given_top10_all5": 0.0,
           "top20_4plus": 108,
-          "mean_top20_hits": 2.477726574500768,
-          "mean_top10_hits": 1.2196620583717357,
-          "mean_top5_hits": 0.5944700460829493,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.46698986577141943,
+          "mean_top20_hits": 2.476993865030675,
+          "mean_top10_hits": 1.2208588957055215,
+          "mean_top5_hits": 0.5950920245398773,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.4694223397796952,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "freq_100": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 77,
-        "1": 499,
+        "1": 500,
         "2": 1025,
         "3": 1092,
         "4": 487,
@@ -4632,14 +4632,14 @@
       },
       "top10_hit_distribution": {
         "0": 698,
-        "1": 1331,
+        "1": 1332,
         "2": 915,
         "3": 266,
         "4": 43,
         "5": 2
       },
       "top5_hit_distribution": {
-        "0": 1591,
+        "0": 1592,
         "1": 1274,
         "2": 347,
         "3": 41,
@@ -4647,19 +4647,19 @@
         "5": 0
       },
       "top20_all5": 75,
-      "top20_rate": 0.02304147465437788,
+      "top20_rate": 0.023034398034398034,
       "top10_all5": 2,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.02666666666666667,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 562,
-      "mean_top20_hits": 2.503225806451613,
-      "mean_top10_hits": 1.2721966205837174,
-      "mean_top5_hits": 0.6448540706605222,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.593398526994658,
+      "mean_top20_hits": 2.5027641277641277,
+      "mean_top10_hits": 1.2721130221130221,
+      "mean_top5_hits": 0.6446560196560197,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.5944498001459779,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -4747,10 +4747,10 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 19,
-            "1": 105,
+            "1": 106,
             "2": 193,
             "3": 220,
             "4": 100,
@@ -4758,14 +4758,14 @@
           },
           "top10_hit_distribution": {
             "0": 143,
-            "1": 255,
+            "1": 256,
             "2": 177,
             "3": 66,
             "4": 9,
             "5": 1
           },
           "top5_hit_distribution": {
-            "0": 307,
+            "0": 308,
             "1": 265,
             "2": 65,
             "3": 13,
@@ -4773,28 +4773,28 @@
             "5": 0
           },
           "top20_all5": 14,
-          "top20_rate": 0.021505376344086023,
+          "top20_rate": 0.02147239263803681,
           "top10_all5": 1,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.07142857142857142,
           "top5_given_top10_all5": 0.0,
           "top20_4plus": 114,
-          "mean_top20_hits": 2.490015360983103,
-          "mean_top10_hits": 1.3026113671274961,
-          "mean_top5_hits": 0.6728110599078341,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.6709710021003316,
+          "mean_top20_hits": 2.4877300613496933,
+          "mean_top10_hits": 1.3021472392638036,
+          "mean_top5_hits": 0.6717791411042945,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.6731295989763808,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "freq_20": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 83,
-        "1": 482,
+        "1": 483,
         "2": 1053,
         "3": 1088,
         "4": 458,
@@ -4802,14 +4802,14 @@
       },
       "top10_hit_distribution": {
         "0": 703,
-        "1": 1318,
+        "1": 1319,
         "2": 955,
         "3": 247,
         "4": 31,
         "5": 1
       },
       "top5_hit_distribution": {
-        "0": 1622,
+        "0": 1623,
         "1": 1266,
         "2": 338,
         "3": 27,
@@ -4817,19 +4817,19 @@
         "5": 0
       },
       "top20_all5": 91,
-      "top20_rate": 0.02795698924731183,
+      "top20_rate": 0.027948402948402947,
       "top10_all5": 1,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.01098901098901099,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 549,
-      "mean_top20_hits": 2.5004608294930875,
-      "mean_top10_hits": 1.2589861751152074,
-      "mean_top5_hits": 0.623963133640553,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.05824570754677022,
+      "mean_top20_hits": 2.5,
+      "mean_top10_hits": 1.258906633906634,
+      "mean_top5_hits": 0.6237714987714987,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.058573067641812575,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -4917,10 +4917,10 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 14,
-            "1": 104,
+            "1": 105,
             "2": 241,
             "3": 186,
             "4": 86,
@@ -4928,14 +4928,14 @@
           },
           "top10_hit_distribution": {
             "0": 140,
-            "1": 266,
+            "1": 267,
             "2": 186,
             "3": 52,
             "4": 6,
             "5": 1
           },
           "top5_hit_distribution": {
-            "0": 320,
+            "0": 321,
             "1": 256,
             "2": 70,
             "3": 5,
@@ -4943,36 +4943,36 @@
             "5": 0
           },
           "top20_all5": 20,
-          "top20_rate": 0.030721966205837174,
+          "top20_rate": 0.03067484662576687,
           "top10_all5": 1,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.05,
           "top5_given_top10_all5": 0.0,
           "top20_4plus": 106,
-          "mean_top20_hits": 2.4393241167434714,
-          "mean_top10_hits": 1.2642089093701996,
-          "mean_top5_hits": 0.631336405529954,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.14186288742215541,
+          "mean_top20_hits": 2.437116564417178,
+          "mean_top10_hits": 1.2638036809815951,
+          "mean_top5_hits": 0.6303680981595092,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.14329986073596238,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "freq_200": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 81,
         "1": 480,
-        "2": 1086,
+        "2": 1087,
         "3": 1089,
         "4": 442,
         "5": 77
       },
       "top10_hit_distribution": {
         "0": 725,
-        "1": 1316,
+        "1": 1317,
         "2": 910,
         "3": 261,
         "4": 40,
@@ -4980,26 +4980,26 @@
       },
       "top5_hit_distribution": {
         "0": 1617,
-        "1": 1280,
+        "1": 1281,
         "2": 315,
         "3": 41,
         "4": 2,
         "5": 0
       },
       "top20_all5": 77,
-      "top20_rate": 0.023655913978494623,
+      "top20_rate": 0.02364864864864865,
       "top10_all5": 3,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.03896103896103896,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 519,
-      "mean_top20_hits": 2.479877112135177,
-      "mean_top10_hits": 1.2577572964669739,
-      "mean_top5_hits": 0.6270353302611367,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.5016288779912725,
+      "mean_top20_hits": 2.47972972972973,
+      "mean_top10_hits": 1.2576781326781328,
+      "mean_top5_hits": 0.6271498771498771,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.5027152219518976,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -5087,18 +5087,18 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 16,
             "1": 103,
-            "2": 208,
+            "2": 209,
             "3": 220,
             "4": 88,
             "5": 16
           },
           "top10_hit_distribution": {
             "0": 157,
-            "1": 245,
+            "1": 246,
             "2": 187,
             "3": 54,
             "4": 8,
@@ -5106,42 +5106,42 @@
           },
           "top5_hit_distribution": {
             "0": 313,
-            "1": 255,
+            "1": 256,
             "2": 71,
             "3": 11,
             "4": 1,
             "5": 0
           },
           "top20_all5": 16,
-          "top20_rate": 0.02457757296466974,
+          "top20_rate": 0.024539877300613498,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 104,
-          "mean_top20_hits": 2.474654377880184,
-          "mean_top10_hits": 1.2488479262672811,
-          "mean_top5_hits": 0.6666666666666666,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.46698986577141943,
+          "mean_top20_hits": 2.473926380368098,
+          "mean_top10_hits": 1.2484662576687116,
+          "mean_top5_hits": 0.6671779141104295,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.4694223397796952,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "freq_5": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 80,
         "1": 482,
-        "2": 1070,
+        "2": 1071,
         "3": 1088,
         "4": 469,
         "5": 66
       },
       "top10_hit_distribution": {
-        "0": 703,
+        "0": 704,
         "1": 1369,
         "2": 883,
         "3": 264,
@@ -5149,7 +5149,7 @@
         "5": 0
       },
       "top5_hit_distribution": {
-        "0": 1618,
+        "0": 1619,
         "1": 1265,
         "2": 339,
         "3": 33,
@@ -5157,19 +5157,19 @@
         "5": 0
       },
       "top20_all5": 66,
-      "top20_rate": 0.020276497695852536,
+      "top20_rate": 0.02027027027027027,
       "top10_all5": 0,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.0,
       "top5_given_top10_all5": null,
       "top20_4plus": 535,
-      "mean_top20_hits": 2.486021505376344,
-      "mean_top10_hits": 1.2506912442396314,
-      "mean_top5_hits": 0.627342549923195,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.9044709410981154,
+      "mean_top20_hits": 2.485872235872236,
+      "mean_top10_hits": 1.2503071253071254,
+      "mean_top5_hits": 0.6271498771498771,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.9049203211651545,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -5257,17 +5257,17 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 11,
             "1": 111,
-            "2": 212,
+            "2": 213,
             "3": 202,
             "4": 100,
             "5": 15
           },
           "top10_hit_distribution": {
-            "0": 154,
+            "0": 155,
             "1": 275,
             "2": 159,
             "3": 56,
@@ -5275,7 +5275,7 @@
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 343,
+            "0": 344,
             "1": 242,
             "2": 59,
             "3": 7,
@@ -5283,35 +5283,35 @@
             "5": 0
           },
           "top20_all5": 15,
-          "top20_rate": 0.02304147465437788,
+          "top20_rate": 0.023006134969325152,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 115,
-          "mean_top20_hits": 2.482334869431644,
-          "mean_top10_hits": 1.2119815668202765,
-          "mean_top5_hits": 0.5852534562211982,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.5702269244167956,
+          "mean_top20_hits": 2.48159509202454,
+          "mean_top10_hits": 1.210122699386503,
+          "mean_top5_hits": 0.5843558282208589,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.5726006587489086,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "freq_50": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 87,
-        "1": 456,
+        "1": 457,
         "2": 1078,
         "3": 1054,
         "4": 521,
         "5": 59
       },
       "top10_hit_distribution": {
-        "0": 706,
+        "0": 707,
         "1": 1341,
         "2": 916,
         "3": 260,
@@ -5319,7 +5319,7 @@
         "5": 0
       },
       "top5_hit_distribution": {
-        "0": 1633,
+        "0": 1634,
         "1": 1242,
         "2": 345,
         "3": 35,
@@ -5327,19 +5327,19 @@
         "5": 0
       },
       "top20_all5": 59,
-      "top20_rate": 0.018125960061443933,
+      "top20_rate": 0.01812039312039312,
       "top10_all5": 0,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.0,
       "top5_given_top10_all5": null,
       "top20_4plus": 580,
-      "mean_top20_hits": 2.5047619047619047,
-      "mean_top10_hits": 1.253763440860215,
-      "mean_top5_hits": 0.6258064516129033,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.9851354121575185,
+      "mean_top20_hits": 2.5042997542997543,
+      "mean_top10_hits": 1.2533783783783783,
+      "mean_top5_hits": 0.6256142506142506,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.9852330129214973,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -5427,17 +5427,17 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 17,
-            "1": 91,
+            "1": 92,
             "2": 221,
             "3": 198,
             "4": 113,
             "5": 11
           },
           "top10_hit_distribution": {
-            "0": 138,
+            "0": 139,
             "1": 279,
             "2": 174,
             "3": 54,
@@ -5445,7 +5445,7 @@
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 322,
+            "0": 323,
             "1": 243,
             "2": 76,
             "3": 10,
@@ -5453,37 +5453,37 @@
             "5": 0
           },
           "top20_all5": 11,
-          "top20_rate": 0.016897081413210446,
+          "top20_rate": 0.01687116564417178,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 124,
-          "mean_top20_hits": 2.509984639016897,
-          "mean_top10_hits": 1.2488479262672811,
-          "mean_top5_hits": 0.65284178187404,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.8998388157162415,
+          "mean_top20_hits": 2.5076687116564416,
+          "mean_top10_hits": 1.2469325153374233,
+          "mean_top5_hits": 0.651840490797546,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.900844464179431,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "gap_age": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 71,
         "1": 479,
         "2": 1039,
         "3": 1104,
-        "4": 492,
+        "4": 493,
         "5": 70
       },
       "top10_hit_distribution": {
         "0": 686,
         "1": 1372,
-        "2": 940,
+        "2": 941,
         "3": 225,
         "4": 32,
         "5": 0
@@ -5491,25 +5491,25 @@
       "top5_hit_distribution": {
         "0": 1602,
         "1": 1284,
-        "2": 345,
+        "2": 346,
         "3": 23,
         "4": 1,
         "5": 0
       },
       "top20_all5": 70,
-      "top20_rate": 0.021505376344086023,
+      "top20_rate": 0.0214987714987715,
       "top10_all5": 0,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.0,
       "top5_given_top10_all5": null,
-      "top20_4plus": 562,
-      "mean_top20_hits": 2.5152073732718896,
-      "mean_top10_hits": 1.2457757296466974,
-      "mean_top5_hits": 0.6288786482334869,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.7955617506075582,
+      "top20_4plus": 563,
+      "mean_top20_hits": 2.5156633906633905,
+      "mean_top10_hits": 1.246007371007371,
+      "mean_top5_hits": 0.6292997542997543,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.7963207725608572,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -5597,19 +5597,19 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 20,
             "1": 93,
             "2": 211,
             "3": 210,
-            "4": 104,
+            "4": 105,
             "5": 13
           },
           "top10_hit_distribution": {
             "0": 140,
             "1": 279,
-            "2": 180,
+            "2": 181,
             "3": 46,
             "4": 6,
             "5": 0
@@ -5617,35 +5617,35 @@
           "top5_hit_distribution": {
             "0": 330,
             "1": 254,
-            "2": 63,
+            "2": 64,
             "3": 4,
             "4": 0,
             "5": 0
           },
           "top20_all5": 13,
-          "top20_rate": 0.019969278033794162,
+          "top20_rate": 0.019938650306748466,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
-          "top20_4plus": 117,
-          "mean_top20_hits": 2.4976958525345623,
-          "mean_top10_hits": 1.2304147465437787,
-          "mean_top5_hits": 0.6021505376344086,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.7625843930456309,
+          "top20_4plus": 118,
+          "mean_top20_hits": 2.5,
+          "mean_top10_hits": 1.23159509202454,
+          "mean_top5_hits": 0.6042944785276073,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.7644042871346759,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "momentum_10_50": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 82,
         "1": 443,
-        "2": 1065,
+        "2": 1066,
         "3": 1121,
         "4": 462,
         "5": 82
@@ -5653,7 +5653,7 @@
       "top10_hit_distribution": {
         "0": 745,
         "1": 1307,
-        "2": 938,
+        "2": 939,
         "3": 239,
         "4": 23,
         "5": 3
@@ -5661,25 +5661,25 @@
       "top5_hit_distribution": {
         "0": 1604,
         "1": 1299,
-        "2": 326,
+        "2": 327,
         "3": 25,
         "4": 1,
         "5": 0
       },
       "top20_all5": 82,
-      "top20_rate": 0.025192012288786484,
+      "top20_rate": 0.025184275184275184,
       "top10_all5": 3,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.036585365853658534,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 544,
-      "mean_top20_hits": 2.517357910906298,
-      "mean_top10_hits": 1.2310291858678954,
-      "mean_top5_hits": 0.6236559139784946,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.28502134179760863,
+      "mean_top20_hits": 2.517199017199017,
+      "mean_top10_hits": 1.2312653562653562,
+      "mean_top5_hits": 0.6240786240786241,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.2859569745323274,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -5767,11 +5767,11 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 12,
             "1": 97,
-            "2": 221,
+            "2": 222,
             "3": 218,
             "4": 90,
             "5": 13
@@ -5779,7 +5779,7 @@
           "top10_hit_distribution": {
             "0": 161,
             "1": 267,
-            "2": 171,
+            "2": 172,
             "3": 48,
             "4": 3,
             "5": 1
@@ -5787,49 +5787,49 @@
           "top5_hit_distribution": {
             "0": 343,
             "1": 246,
-            "2": 58,
+            "2": 59,
             "3": 4,
             "4": 0,
             "5": 0
           },
           "top20_all5": 13,
-          "top20_rate": 0.019969278033794162,
+          "top20_rate": 0.019938650306748466,
           "top10_all5": 1,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.07692307692307693,
           "top5_given_top10_all5": 0.0,
           "top20_4plus": 103,
-          "mean_top20_hits": 2.485407066052227,
-          "mean_top10_hits": 1.1827956989247312,
-          "mean_top5_hits": 0.5745007680491552,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.7625843930456309,
+          "mean_top20_hits": 2.4846625766871164,
+          "mean_top10_hits": 1.1840490797546013,
+          "mean_top5_hits": 0.5766871165644172,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.7644042871346759,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "momentum_20_100": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 78,
         "1": 479,
         "2": 1044,
-        "3": 1095,
+        "3": 1096,
         "4": 457,
         "5": 102
       },
       "top10_hit_distribution": {
         "0": 719,
-        "1": 1316,
+        "1": 1317,
         "2": 917,
         "3": 269,
         "4": 33,
         "5": 1
       },
       "top5_hit_distribution": {
-        "0": 1596,
+        "0": 1597,
         "1": 1303,
         "2": 322,
         "3": 34,
@@ -5837,20 +5837,20 @@
         "5": 0
       },
       "top20_all5": 102,
-      "top20_rate": 0.03133640552995392,
+      "top20_rate": 0.03132678132678133,
       "top10_all5": 1,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.00980392156862745,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 559,
-      "mean_top20_hits": 2.5161290322580645,
-      "mean_top10_hits": 1.2577572964669739,
-      "mean_top5_hits": 0.6294930875576037,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.002975054357343942,
-      "top20_5of5_p_bonferroni_family_42": 0.12495228300844557,
+      "mean_top20_hits": 2.5162776412776413,
+      "mean_top10_hits": 1.2576781326781328,
+      "mean_top5_hits": 0.6292997542997543,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.003001202399690495,
+      "top20_5of5_p_bonferroni_family_42": 0.12605050078700078,
       "chronological_splits": {
         "discovery": {
           "targets": 1953,
@@ -5937,25 +5937,25 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 16,
             "1": 98,
             "2": 219,
-            "3": 212,
+            "3": 213,
             "4": 84,
             "5": 22
           },
           "top10_hit_distribution": {
             "0": 134,
-            "1": 280,
+            "1": 281,
             "2": 186,
             "3": 42,
             "4": 9,
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 326,
+            "0": 327,
             "1": 257,
             "2": 64,
             "3": 4,
@@ -5963,43 +5963,43 @@
             "5": 0
           },
           "top20_all5": 22,
-          "top20_rate": 0.03379416282642089,
+          "top20_rate": 0.03374233128834356,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 106,
-          "mean_top20_hits": 2.485407066052227,
-          "mean_top10_hits": 1.250384024577573,
-          "mean_top5_hits": 0.6098310291858678,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.06164023310847881,
+          "mean_top20_hits": 2.486196319018405,
+          "mean_top10_hits": 1.25,
+          "mean_top5_hits": 0.6088957055214724,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.062434710783348654,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "pair_affinity_50": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 74,
         "1": 492,
-        "2": 1067,
+        "2": 1068,
         "3": 1072,
         "4": 469,
         "5": 81
       },
       "top10_hit_distribution": {
         "0": 712,
-        "1": 1327,
+        "1": 1328,
         "2": 930,
         "3": 257,
         "4": 28,
         "5": 1
       },
       "top5_hit_distribution": {
-        "0": 1592,
+        "0": 1593,
         "1": 1322,
         "2": 318,
         "3": 23,
@@ -6007,19 +6007,19 @@
         "5": 0
       },
       "top20_all5": 81,
-      "top20_rate": 0.02488479262672811,
+      "top20_rate": 0.024877149877149878,
       "top10_all5": 1,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.012345679012345678,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 550,
-      "mean_top20_hits": 2.4955453149001534,
-      "mean_top10_hits": 1.251920122887865,
-      "mean_top5_hits": 0.6227342549923195,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.3247306958034563,
+      "mean_top20_hits": 2.4953931203931203,
+      "mean_top10_hits": 1.2518427518427517,
+      "mean_top5_hits": 0.6225429975429976,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.32571988365320803,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -6107,25 +6107,25 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 15,
             "1": 111,
-            "2": 188,
+            "2": 189,
             "3": 215,
             "4": 98,
             "5": 24
           },
           "top10_hit_distribution": {
             "0": 139,
-            "1": 276,
+            "1": 277,
             "2": 177,
             "3": 53,
             "4": 6,
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 310,
+            "0": 311,
             "1": 273,
             "2": 63,
             "3": 5,
@@ -6133,30 +6133,30 @@
             "5": 0
           },
           "top20_all5": 24,
-          "top20_rate": 0.03686635944700461,
+          "top20_rate": 0.03680981595092025,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 122,
-          "mean_top20_hits": 2.525345622119816,
-          "mean_top10_hits": 1.2488479262672811,
-          "mean_top5_hits": 0.6359447004608295,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.022964207365093678,
-          "top20_5of5_p_bonferroni_family_42": 0.9644967093339345
+          "mean_top20_hits": 2.5245398773006134,
+          "mean_top10_hits": 1.2484662576687116,
+          "mean_top5_hits": 0.6349693251533742,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.02332649893096273,
+          "top20_5of5_p_bonferroni_family_42": 0.9797129551004348
         }
       }
     },
     "position_global": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 82,
         "1": 478,
         "2": 1102,
-        "3": 1056,
+        "3": 1057,
         "4": 465,
         "5": 72
       },
@@ -6164,32 +6164,32 @@
         "0": 707,
         "1": 1358,
         "2": 918,
-        "3": 237,
+        "3": 238,
         "4": 33,
         "5": 2
       },
       "top5_hit_distribution": {
         "0": 1644,
-        "1": 1262,
+        "1": 1263,
         "2": 325,
         "3": 23,
         "4": 1,
         "5": 0
       },
       "top20_all5": 72,
-      "top20_rate": 0.022119815668202765,
+      "top20_rate": 0.022113022113022112,
       "top10_all5": 2,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.027777777777777776,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 537,
-      "mean_top20_hits": 2.47926267281106,
-      "mean_top10_hits": 1.2433179723502303,
-      "mean_top5_hits": 0.6098310291858678,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.721883756428738,
+      "mean_top20_hits": 2.4794226044226044,
+      "mean_top10_hits": 1.2438574938574938,
+      "mean_top5_hits": 0.60995085995086,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.7227861354797938,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -6277,12 +6277,12 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 18,
             "1": 86,
             "2": 234,
-            "3": 209,
+            "3": 210,
             "4": 90,
             "5": 14
           },
@@ -6290,41 +6290,41 @@
             "0": 130,
             "1": 289,
             "2": 180,
-            "3": 47,
+            "3": 48,
             "4": 5,
             "5": 0
           },
           "top5_hit_distribution": {
             "0": 319,
-            "1": 263,
+            "1": 264,
             "2": 63,
             "3": 6,
             "4": 0,
             "5": 0
           },
           "top20_all5": 14,
-          "top20_rate": 0.021505376344086023,
+          "top20_rate": 0.02147239263803681,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 104,
-          "mean_top20_hits": 2.474654377880184,
-          "mean_top10_hits": 1.2442396313364055,
-          "mean_top5_hits": 0.6251920122887865,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.6709710021003316,
+          "mean_top20_hits": 2.4754601226993866,
+          "mean_top10_hits": 1.2469325153374233,
+          "mean_top5_hits": 0.6257668711656442,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.6731295989763808,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "prev_1": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 89,
-        "1": 448,
+        "1": 449,
         "2": 1071,
         "3": 1081,
         "4": 491,
@@ -6332,14 +6332,14 @@
       },
       "top10_hit_distribution": {
         "0": 708,
-        "1": 1365,
+        "1": 1366,
         "2": 897,
         "3": 257,
         "4": 28,
         "5": 0
       },
       "top5_hit_distribution": {
-        "0": 1589,
+        "0": 1590,
         "1": 1302,
         "2": 340,
         "3": 23,
@@ -6347,19 +6347,19 @@
         "5": 0
       },
       "top20_all5": 75,
-      "top20_rate": 0.02304147465437788,
+      "top20_rate": 0.023034398034398034,
       "top10_all5": 0,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.0,
       "top5_given_top10_all5": null,
       "top20_4plus": 566,
-      "mean_top20_hits": 2.5105990783410137,
-      "mean_top10_hits": 1.2417818740399384,
-      "mean_top5_hits": 0.631336405529954,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.593398526994658,
+      "mean_top20_hits": 2.510135135135135,
+      "mean_top10_hits": 1.2417076167076166,
+      "mean_top5_hits": 0.6311425061425061,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.5944498001459779,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -6447,10 +6447,10 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 20,
-            "1": 93,
+            "1": 94,
             "2": 211,
             "3": 211,
             "4": 99,
@@ -6458,14 +6458,14 @@
           },
           "top10_hit_distribution": {
             "0": 147,
-            "1": 283,
+            "1": 284,
             "2": 170,
             "3": 46,
             "4": 5,
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 322,
+            "0": 323,
             "1": 258,
             "2": 70,
             "3": 1,
@@ -6473,35 +6473,35 @@
             "5": 0
           },
           "top20_all5": 17,
-          "top20_rate": 0.026113671274961597,
+          "top20_rate": 0.02607361963190184,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 116,
-          "mean_top20_hits": 2.5023041474654377,
-          "mean_top10_hits": 1.1996927803379416,
-          "mean_top5_hits": 0.6159754224270353,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.36796581697140107,
+          "mean_top20_hits": 2.5,
+          "mean_top10_hits": 1.1993865030674846,
+          "mean_top5_hits": 0.6150306748466258,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.37029902394243364,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "prev_3": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 76,
-        "1": 474,
+        "1": 475,
         "2": 1095,
         "3": 1067,
         "4": 475,
         "5": 68
       },
       "top10_hit_distribution": {
-        "0": 704,
+        "0": 705,
         "1": 1310,
         "2": 941,
         "3": 267,
@@ -6509,7 +6509,7 @@
         "5": 0
       },
       "top5_hit_distribution": {
-        "0": 1589,
+        "0": 1590,
         "1": 1302,
         "2": 340,
         "3": 23,
@@ -6517,19 +6517,19 @@
         "5": 0
       },
       "top20_all5": 68,
-      "top20_rate": 0.020890937019969278,
+      "top20_rate": 0.020884520884520884,
       "top10_all5": 0,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.0,
       "top5_given_top10_all5": null,
       "top20_4plus": 543,
-      "mean_top20_hits": 2.490015360983103,
-      "mean_top10_hits": 1.2672811059907834,
-      "mean_top5_hits": 0.631336405529954,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.8566783976261804,
+      "mean_top20_hits": 2.4895577395577395,
+      "mean_top10_hits": 1.2668918918918919,
+      "mean_top5_hits": 0.6311425061425061,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.8572803693844084,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -6617,17 +6617,17 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 13,
-            "1": 103,
+            "1": 104,
             "2": 221,
             "3": 196,
             "4": 104,
             "5": 14
           },
           "top10_hit_distribution": {
-            "0": 151,
+            "0": 152,
             "1": 256,
             "2": 192,
             "3": 45,
@@ -6635,7 +6635,7 @@
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 322,
+            "0": 323,
             "1": 258,
             "2": 70,
             "3": 1,
@@ -6643,35 +6643,35 @@
             "5": 0
           },
           "top20_all5": 14,
-          "top20_rate": 0.021505376344086023,
+          "top20_rate": 0.02147239263803681,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 118,
-          "mean_top20_hits": 2.4869431643625193,
-          "mean_top10_hits": 1.2334869431643625,
-          "mean_top5_hits": 0.6159754224270353,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.6709710021003316,
+          "mean_top20_hits": 2.4846625766871164,
+          "mean_top10_hits": 1.23159509202454,
+          "mean_top5_hits": 0.6150306748466258,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.6731295989763808,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "prev_5": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 75,
         "1": 492,
-        "2": 1062,
+        "2": 1063,
         "3": 1097,
         "4": 457,
         "5": 72
       },
       "top10_hit_distribution": {
-        "0": 692,
+        "0": 693,
         "1": 1337,
         "2": 946,
         "3": 247,
@@ -6679,7 +6679,7 @@
         "5": 0
       },
       "top5_hit_distribution": {
-        "0": 1592,
+        "0": 1593,
         "1": 1299,
         "2": 338,
         "3": 25,
@@ -6687,19 +6687,19 @@
         "5": 0
       },
       "top20_all5": 72,
-      "top20_rate": 0.022119815668202765,
+      "top20_rate": 0.022113022113022112,
       "top10_all5": 0,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.0,
       "top5_given_top10_all5": null,
       "top20_4plus": 529,
-      "mean_top20_hits": 2.4869431643625193,
-      "mean_top10_hits": 1.260215053763441,
-      "mean_top5_hits": 0.6310291858678956,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.721883756428738,
+      "mean_top20_hits": 2.486793611793612,
+      "mean_top10_hits": 1.25982800982801,
+      "mean_top5_hits": 0.6308353808353808,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.7227861354797938,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -6787,17 +6787,17 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 12,
             "1": 109,
-            "2": 206,
+            "2": 207,
             "3": 213,
             "4": 94,
             "5": 17
           },
           "top10_hit_distribution": {
-            "0": 143,
+            "0": 144,
             "1": 265,
             "2": 192,
             "3": 44,
@@ -6805,7 +6805,7 @@
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 323,
+            "0": 324,
             "1": 259,
             "2": 67,
             "3": 2,
@@ -6813,36 +6813,36 @@
             "5": 0
           },
           "top20_all5": 17,
-          "top20_rate": 0.026113671274961597,
+          "top20_rate": 0.02607361963190184,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 111,
-          "mean_top20_hits": 2.490015360983103,
-          "mean_top10_hits": 1.2427035330261136,
-          "mean_top5_hits": 0.6129032258064516,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.36796581697140107,
+          "mean_top20_hits": 2.4892638036809815,
+          "mean_top10_hits": 1.24079754601227,
+          "mean_top5_hits": 0.6119631901840491,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.37029902394243364,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "return_fit": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 81,
         "1": 504,
-        "2": 1015,
+        "2": 1016,
         "3": 1086,
         "4": 491,
         "5": 78
       },
       "top10_hit_distribution": {
         "0": 689,
-        "1": 1380,
+        "1": 1381,
         "2": 890,
         "3": 265,
         "4": 31,
@@ -6850,26 +6850,26 @@
       },
       "top5_hit_distribution": {
         "0": 1585,
-        "1": 1323,
+        "1": 1324,
         "2": 311,
         "3": 36,
         "4": 0,
         "5": 0
       },
       "top20_all5": 78,
-      "top20_rate": 0.023963133640552997,
+      "top20_rate": 0.023955773955773956,
       "top10_all5": 0,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.0,
       "top5_given_top10_all5": null,
       "top20_4plus": 569,
-      "mean_top20_hits": 2.5026113671274963,
-      "mean_top10_hits": 1.2531490015360982,
-      "mean_top5_hits": 0.6307219662058372,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.45569612296061196,
+      "mean_top20_hits": 2.5024570024570023,
+      "mean_top10_hits": 1.253071253071253,
+      "mean_top5_hits": 0.6308353808353808,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.4567783916169132,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -6957,18 +6957,18 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 12,
             "1": 102,
-            "2": 202,
+            "2": 203,
             "3": 222,
             "4": 98,
             "5": 15
           },
           "top10_hit_distribution": {
             "0": 126,
-            "1": 280,
+            "1": 281,
             "2": 179,
             "3": 56,
             "4": 10,
@@ -6976,42 +6976,42 @@
           },
           "top5_hit_distribution": {
             "0": 317,
-            "1": 260,
+            "1": 261,
             "2": 65,
             "3": 9,
             "4": 0,
             "5": 0
           },
           "top20_all5": 15,
-          "top20_rate": 0.02304147465437788,
+          "top20_rate": 0.023006134969325152,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 113,
-          "mean_top20_hits": 2.517665130568356,
-          "mean_top10_hits": 1.2995391705069124,
-          "mean_top5_hits": 0.6405529953917051,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.5702269244167956,
+          "mean_top20_hits": 2.516871165644172,
+          "mean_top10_hits": 1.299079754601227,
+          "mean_top5_hits": 0.6411042944785276,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.5726006587489086,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
     },
     "transition_position": {
-      "targets": 3255,
+      "targets": 3256,
       "top20_hit_distribution": {
         "0": 75,
         "1": 492,
-        "2": 1066,
+        "2": 1067,
         "3": 1097,
         "4": 454,
         "5": 71
       },
       "top10_hit_distribution": {
-        "0": 680,
+        "0": 681,
         "1": 1367,
         "2": 937,
         "3": 238,
@@ -7019,7 +7019,7 @@
         "5": 1
       },
       "top5_hit_distribution": {
-        "0": 1595,
+        "0": 1596,
         "1": 1287,
         "2": 345,
         "3": 26,
@@ -7027,19 +7027,19 @@
         "5": 0
       },
       "top20_all5": 71,
-      "top20_rate": 0.021812596006144394,
+      "top20_rate": 0.021805896805896806,
       "top10_all5": 1,
       "top5_all5": 0,
       "top10_given_top20_all5": 0.014084507042253521,
       "top5_given_top10_all5": 0.0,
       "top20_4plus": 525,
-      "mean_top20_hits": 2.4841781874039937,
-      "mean_top10_hits": 1.2559139784946236,
-      "mean_top5_hits": 0.6337941628264209,
-      "random_top20_5of5_expected_count": 76.6943866943867,
-      "random_top10_5of5_expected_count": 1.2465805886858519,
-      "random_top5_5of5_expected_count": 0.004946748367801,
-      "top20_5of5_p_unadjusted_one_sided": 0.760181784977929,
+      "mean_top20_hits": 2.484029484029484,
+      "mean_top10_hits": 1.2555282555282554,
+      "mean_top5_hits": 0.6335995085995086,
+      "random_top20_5of5_expected_count": 76.71794871794872,
+      "random_top10_5of5_expected_count": 1.2469635627530364,
+      "random_top5_5of5_expected_count": 0.004948268106162843,
+      "top20_5of5_p_unadjusted_one_sided": 0.7610154085617187,
       "top20_5of5_p_bonferroni_family_42": 1.0,
       "chronological_splits": {
         "discovery": {
@@ -7127,17 +7127,17 @@
           "top20_5of5_p_bonferroni_family_42": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 14,
             "1": 106,
-            "2": 206,
+            "2": 207,
             "3": 212,
             "4": 95,
             "5": 18
           },
           "top10_hit_distribution": {
-            "0": 140,
+            "0": 141,
             "1": 276,
             "2": 176,
             "3": 55,
@@ -7145,7 +7145,7 @@
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 323,
+            "0": 324,
             "1": 270,
             "2": 56,
             "3": 2,
@@ -7153,19 +7153,19 @@
             "5": 0
           },
           "top20_all5": 18,
-          "top20_rate": 0.027649769585253458,
+          "top20_rate": 0.027607361963190184,
           "top10_all5": 0,
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
           "top20_4plus": 113,
-          "mean_top20_hits": 2.4946236559139785,
-          "mean_top10_hits": 1.2427035330261136,
-          "mean_top5_hits": 0.5960061443932412,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
-          "top20_5of5_p_unadjusted_one_sided": 0.2787106416867855,
+          "mean_top20_hits": 2.4938650306748467,
+          "mean_top10_hits": 1.24079754601227,
+          "mean_top5_hits": 0.5950920245398773,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
+          "top20_5of5_p_unadjusted_one_sided": 0.28081367422987386,
           "top20_5of5_p_bonferroni_family_42": 1.0
         }
       }
@@ -7222,25 +7222,25 @@
           "top20_5of5_p_bonferroni_family_46": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 14,
-            "1": 109,
+            "1": 110,
             "2": 227,
             "3": 198,
             "4": 76,
             "5": 27
           },
           "top20_all5": 27,
-          "top20_rate": 0.041474654377880185,
-          "mean_top20_hits": 2.4516129032258065,
+          "top20_rate": 0.04141104294478527,
+          "mean_top20_hits": 2.4493865030674846,
           "top10_all5": 0,
           "top5_all5": 0,
           "random_top20_baseline_rate": 0.02356202356202356,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "top20_5of5_p_unadjusted_one_sided": 0.003966109641983498,
-          "top20_5of5_p_holm_within_4_fixed_mixes": 0.015864438567933993,
-          "top20_5of5_p_bonferroni_family_46": 0.1824410435312409
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "top20_5of5_p_unadjusted_one_sided": 0.004046543502749791,
+          "top20_5of5_p_holm_within_4_fixed_mixes": 0.016186174010999164,
+          "top20_5of5_p_bonferroni_family_46": 0.1861410011264904
         }
       }
     },
@@ -7295,24 +7295,24 @@
           "top20_5of5_p_bonferroni_family_46": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 13,
             "1": 103,
-            "2": 237,
+            "2": 238,
             "3": 195,
             "4": 79,
             "5": 24
           },
           "top20_all5": 24,
-          "top20_rate": 0.03686635944700461,
-          "mean_top20_hits": 2.4546850998463903,
+          "top20_rate": 0.03680981595092025,
+          "mean_top20_hits": 2.4539877300613497,
           "top10_all5": 1,
           "top5_all5": 0,
           "random_top20_baseline_rate": 0.02356202356202356,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "top20_5of5_p_unadjusted_one_sided": 0.022964207365093678,
-          "top20_5of5_p_holm_within_4_fixed_mixes": 0.06889262209528103,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "top20_5of5_p_unadjusted_one_sided": 0.02332649893096273,
+          "top20_5of5_p_holm_within_4_fixed_mixes": 0.0699794967928882,
           "top20_5of5_p_bonferroni_family_46": 1.0
         }
       }
@@ -7368,24 +7368,24 @@
           "top20_5of5_p_bonferroni_family_46": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 14,
             "1": 90,
-            "2": 227,
+            "2": 228,
             "3": 212,
             "4": 94,
             "5": 14
           },
           "top20_all5": 14,
-          "top20_rate": 0.021505376344086023,
-          "mean_top20_hits": 2.4976958525345623,
+          "top20_rate": 0.02147239263803681,
+          "mean_top20_hits": 2.496932515337423,
           "top10_all5": 1,
           "top5_all5": 0,
           "random_top20_baseline_rate": 0.02356202356202356,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "top20_5of5_p_unadjusted_one_sided": 0.6709710021003316,
-          "top20_5of5_p_holm_within_4_fixed_mixes": 0.6709710021003316,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "top20_5of5_p_unadjusted_one_sided": 0.6731295989763808,
+          "top20_5of5_p_holm_within_4_fixed_mixes": 0.6731295989763808,
           "top20_5of5_p_bonferroni_family_46": 1.0
         }
       }
@@ -7442,24 +7442,24 @@
           "top20_5of5_p_bonferroni_family_46": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "top20_hit_distribution": {
             "0": 16,
             "1": 102,
-            "2": 239,
+            "2": 240,
             "3": 195,
             "4": 76,
             "5": 23
           },
           "top20_all5": 23,
-          "top20_rate": 0.03533026113671275,
-          "mean_top20_hits": 2.4331797235023043,
+          "top20_rate": 0.0352760736196319,
+          "mean_top20_hits": 2.432515337423313,
           "top10_all5": 1,
           "top5_all5": 0,
           "random_top20_baseline_rate": 0.02356202356202356,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "top20_5of5_p_unadjusted_one_sided": 0.03834028764594871,
-          "top20_5of5_p_holm_within_4_fixed_mixes": 0.07668057529189742,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "top20_5of5_p_unadjusted_one_sided": 0.03888928150993064,
+          "top20_5of5_p_holm_within_4_fixed_mixes": 0.07777856301986127,
           "top20_5of5_p_bonferroni_family_46": 1.0
         }
       }
@@ -7604,28 +7604,28 @@
           "top5_5of5_p_bonferroni_family_54": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "anchor_top20": "momentum_20_100",
           "candidate_set_invariant": true,
-          "top20_set_preserved_targets": 651,
+          "top20_set_preserved_targets": 652,
           "top20_hit_distribution": {
             "0": 16,
             "1": 98,
             "2": 219,
-            "3": 212,
+            "3": 213,
             "4": 84,
             "5": 22
           },
           "top10_hit_distribution": {
             "0": 130,
-            "1": 282,
+            "1": 283,
             "2": 184,
             "3": 47,
             "4": 8,
             "5": 0
           },
           "top5_hit_distribution": {
-            "0": 328,
+            "0": 329,
             "1": 253,
             "2": 67,
             "3": 3,
@@ -7637,27 +7637,27 @@
           "top5_all5": 0,
           "top10_given_top20_all5": 0.0,
           "top5_given_top10_all5": null,
-          "mean_top20_hits": 2.485407066052227,
-          "mean_top10_hits": 1.2642089093701996,
-          "mean_top5_hits": 0.6082949308755761,
+          "mean_top20_hits": 2.486196319018405,
+          "mean_top10_hits": 1.2638036809815951,
+          "mean_top5_hits": 0.6073619631901841,
           "random_top20_5of5_baseline_rate": 0.02356202356202356,
           "random_top10_5of5_baseline_rate": 0.0003829740671845935,
           "random_top5_5of5_baseline_rate": 1.519738361843625e-06,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
           "paired_vs_anchor": {
             "top10": {
               "mix_better": 86,
-              "tie": 485,
+              "tie": 486,
               "anchor_better": 80,
-              "mean_hit_delta_mix_minus_anchor": 0.013824884792626729
+              "mean_hit_delta_mix_minus_anchor": 0.013803680981595092
             },
             "top5": {
               "mix_better": 57,
-              "tie": 538,
+              "tie": 539,
               "anchor_better": 56,
-              "mean_hit_delta_mix_minus_anchor": -0.0015360983102918587
+              "mean_hit_delta_mix_minus_anchor": -0.0015337423312883436
             }
           },
           "top10_5of5_p_unadjusted_one_sided": 1.0,
@@ -7808,28 +7808,28 @@
           "top5_5of5_p_bonferroni_family_54": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "anchor_top20": "momentum_20_100",
           "candidate_set_invariant": true,
-          "top20_set_preserved_targets": 651,
+          "top20_set_preserved_targets": 652,
           "top20_hit_distribution": {
             "0": 16,
             "1": 98,
             "2": 219,
-            "3": 212,
+            "3": 213,
             "4": 84,
             "5": 22
           },
           "top10_hit_distribution": {
             "0": 134,
-            "1": 265,
+            "1": 266,
             "2": 196,
             "3": 51,
             "4": 4,
             "5": 1
           },
           "top5_hit_distribution": {
-            "0": 326,
+            "0": 327,
             "1": 268,
             "2": 53,
             "3": 4,
@@ -7841,30 +7841,30 @@
           "top5_all5": 0,
           "top10_given_top20_all5": 0.045454545454545456,
           "top5_given_top10_all5": 0.0,
-          "mean_top20_hits": 2.485407066052227,
-          "mean_top10_hits": 1.2764976958525345,
-          "mean_top5_hits": 0.5929339477726574,
+          "mean_top20_hits": 2.486196319018405,
+          "mean_top10_hits": 1.2760736196319018,
+          "mean_top5_hits": 0.5920245398773006,
           "random_top20_5of5_baseline_rate": 0.02356202356202356,
           "random_top10_5of5_baseline_rate": 0.0003829740671845935,
           "random_top5_5of5_baseline_rate": 1.519738361843625e-06,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
           "paired_vs_anchor": {
             "top10": {
               "mix_better": 112,
-              "tie": 432,
+              "tie": 433,
               "anchor_better": 107,
-              "mean_hit_delta_mix_minus_anchor": 0.026113671274961597
+              "mean_hit_delta_mix_minus_anchor": 0.02607361963190184
             },
             "top5": {
               "mix_better": 81,
-              "tie": 481,
+              "tie": 482,
               "anchor_better": 89,
-              "mean_hit_delta_mix_minus_anchor": -0.016897081413210446
+              "mean_hit_delta_mix_minus_anchor": -0.01687116564417178
             }
           },
-          "top10_5of5_p_unadjusted_one_sided": 0.220703641349343,
+          "top10_5of5_p_unadjusted_one_sided": 0.2210020916453576,
           "top10_5of5_p_holm_within_8_constrained_tests": 1.0,
           "top10_5of5_p_bonferroni_family_54": 1.0,
           "top5_5of5_p_unadjusted_one_sided": 1.0,
@@ -8012,28 +8012,28 @@
           "top5_5of5_p_bonferroni_family_54": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "anchor_top20": "momentum_20_100",
           "candidate_set_invariant": true,
-          "top20_set_preserved_targets": 651,
+          "top20_set_preserved_targets": 652,
           "top20_hit_distribution": {
             "0": 16,
             "1": 98,
             "2": 219,
-            "3": 212,
+            "3": 213,
             "4": 84,
             "5": 22
           },
           "top10_hit_distribution": {
             "0": 144,
-            "1": 265,
+            "1": 266,
             "2": 186,
             "3": 47,
             "4": 8,
             "5": 1
           },
           "top5_hit_distribution": {
-            "0": 329,
+            "0": 330,
             "1": 253,
             "2": 63,
             "3": 6,
@@ -8045,30 +8045,30 @@
           "top5_all5": 0,
           "top10_given_top20_all5": 0.045454545454545456,
           "top5_given_top10_all5": 0.0,
-          "mean_top20_hits": 2.485407066052227,
-          "mean_top10_hits": 1.251920122887865,
-          "mean_top5_hits": 0.6098310291858678,
+          "mean_top20_hits": 2.486196319018405,
+          "mean_top10_hits": 1.2515337423312884,
+          "mean_top5_hits": 0.6088957055214724,
           "random_top20_5of5_baseline_rate": 0.02356202356202356,
           "random_top10_5of5_baseline_rate": 0.0003829740671845935,
           "random_top5_5of5_baseline_rate": 1.519738361843625e-06,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
           "paired_vs_anchor": {
             "top10": {
               "mix_better": 108,
-              "tie": 434,
+              "tie": 435,
               "anchor_better": 109,
-              "mean_hit_delta_mix_minus_anchor": 0.0015360983102918587
+              "mean_hit_delta_mix_minus_anchor": 0.0015337423312883436
             },
             "top5": {
               "mix_better": 98,
-              "tie": 453,
+              "tie": 454,
               "anchor_better": 100,
               "mean_hit_delta_mix_minus_anchor": 0.0
             }
           },
-          "top10_5of5_p_unadjusted_one_sided": 0.220703641349343,
+          "top10_5of5_p_unadjusted_one_sided": 0.2210020916453576,
           "top10_5of5_p_holm_within_8_constrained_tests": 1.0,
           "top10_5of5_p_bonferroni_family_54": 1.0,
           "top5_5of5_p_unadjusted_one_sided": 1.0,
@@ -8217,28 +8217,28 @@
           "top5_5of5_p_bonferroni_family_54": 1.0
         },
         "oos": {
-          "targets": 651,
+          "targets": 652,
           "anchor_top20": "momentum_20_100",
           "candidate_set_invariant": true,
-          "top20_set_preserved_targets": 651,
+          "top20_set_preserved_targets": 652,
           "top20_hit_distribution": {
             "0": 16,
             "1": 98,
             "2": 219,
-            "3": 212,
+            "3": 213,
             "4": 84,
             "5": 22
           },
           "top10_hit_distribution": {
             "0": 135,
-            "1": 272,
+            "1": 273,
             "2": 188,
             "3": 49,
             "4": 6,
             "5": 1
           },
           "top5_hit_distribution": {
-            "0": 320,
+            "0": 321,
             "1": 263,
             "2": 62,
             "3": 6,
@@ -8250,30 +8250,30 @@
           "top5_all5": 0,
           "top10_given_top20_all5": 0.045454545454545456,
           "top5_given_top10_all5": 0.0,
-          "mean_top20_hits": 2.485407066052227,
-          "mean_top10_hits": 1.2657450076804915,
-          "mean_top5_hits": 0.6221198156682027,
+          "mean_top20_hits": 2.486196319018405,
+          "mean_top10_hits": 1.2653374233128833,
+          "mean_top5_hits": 0.6211656441717791,
           "random_top20_5of5_baseline_rate": 0.02356202356202356,
           "random_top10_5of5_baseline_rate": 0.0003829740671845935,
           "random_top5_5of5_baseline_rate": 1.519738361843625e-06,
-          "random_top20_5of5_expected_count": 15.338877338877339,
-          "random_top10_5of5_expected_count": 0.24931611773717038,
-          "random_top5_5of5_expected_count": 0.0009893496735601998,
+          "random_top20_5of5_expected_count": 15.362439362439362,
+          "random_top10_5of5_expected_count": 0.24969909180435496,
+          "random_top5_5of5_expected_count": 0.0009908694119220435,
           "paired_vs_anchor": {
             "top10": {
               "mix_better": 111,
-              "tie": 431,
+              "tie": 432,
               "anchor_better": 109,
-              "mean_hit_delta_mix_minus_anchor": 0.015360983102918587
+              "mean_hit_delta_mix_minus_anchor": 0.015337423312883436
             },
             "top5": {
               "mix_better": 90,
-              "tie": 482,
+              "tie": 483,
               "anchor_better": 79,
-              "mean_hit_delta_mix_minus_anchor": 0.01228878648233487
+              "mean_hit_delta_mix_minus_anchor": 0.012269938650306749
             }
           },
-          "top10_5of5_p_unadjusted_one_sided": 0.220703641349343,
+          "top10_5of5_p_unadjusted_one_sided": 0.2210020916453576,
           "top10_5of5_p_holm_within_8_constrained_tests": 1.0,
           "top10_5of5_p_bonferroni_family_54": 1.0,
           "top5_5of5_p_unadjusted_one_sided": 1.0,
